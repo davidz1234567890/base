@@ -1,0 +1,194 @@
+{
+   "ActiveEmotionalView":"Default View",
+   "Default View_ScaleFactor":"0.769854",
+   "Default View_TopLeft":"4214,1742",
+   "ExpandedHierarchyInLayout":"",
+   "guistr":"# # String gsaved with Nlview 7.8.0 2024-04-26 e1825d835c VDI=44 GEI=38 GUI=JA:21.0 TLS
+#  -string -flagsOSRD
+preplace port DRU_CLK_IN -pg 1 -lvl 0 -x -60 -y 1930 -defaultsOSRD
+preplace port RX_DDC_OUT -pg 1 -lvl 14 -x 5730 -y 1880 -defaultsOSRD
+preplace port TX_DDC_OUT -pg 1 -lvl 14 -x 5730 -y 1900 -defaultsOSRD
+preplace port dip_switch_4bits -pg 1 -lvl 14 -x 5730 -y 1200 -defaultsOSRD
+preplace port fmch_iic -pg 1 -lvl 14 -x 5730 -y 460 -defaultsOSRD
+preplace port led_4bits -pg 1 -lvl 14 -x 5730 -y 620 -defaultsOSRD
+preplace port push_button_4bits -pg 1 -lvl 14 -x 5730 -y 1550 -defaultsOSRD
+preplace port port-id_HDMI_RX_CLK_N_IN -pg 1 -lvl 0 -x -60 -y 1950 -defaultsOSRD
+preplace port port-id_HDMI_RX_CLK_P_IN -pg 1 -lvl 0 -x -60 -y 1970 -defaultsOSRD
+preplace port port-id_HDMI_TX_CLK_N_OUT -pg 1 -lvl 14 -x 5730 -y 1920 -defaultsOSRD
+preplace port port-id_HDMI_TX_CLK_P_OUT -pg 1 -lvl 14 -x 5730 -y 1940 -defaultsOSRD
+preplace port port-id_IDT_8T49N241_LOL_IN -pg 1 -lvl 0 -x -60 -y 2030 -defaultsOSRD
+preplace port port-id_RX_DET_IN -pg 1 -lvl 0 -x -60 -y 2050 -defaultsOSRD
+preplace port port-id_RX_HPD_OUT -pg 1 -lvl 14 -x 5730 -y 2000 -defaultsOSRD
+preplace port port-id_RX_REFCLK_N_OUT -pg 1 -lvl 14 -x 5730 -y 2020 -defaultsOSRD
+preplace port port-id_RX_REFCLK_P_OUT -pg 1 -lvl 14 -x 5730 -y 2040 -defaultsOSRD
+preplace port port-id_TX_HPD_IN -pg 1 -lvl 0 -x -60 -y 2140 -defaultsOSRD
+preplace port port-id_TX_REFCLK_N_IN -pg 1 -lvl 0 -x -60 -y 2160 -defaultsOSRD
+preplace port port-id_TX_REFCLK_P_IN -pg 1 -lvl 0 -x -60 -y 2180 -defaultsOSRD
+preplace port port-id_reset -pg 1 -lvl 0 -x -60 -y 700 -defaultsOSRD
+preplace portBus HDMI_RX_DAT_N_IN -pg 1 -lvl 0 -x -60 -y 1990 -defaultsOSRD
+preplace portBus HDMI_RX_DAT_P_IN -pg 1 -lvl 0 -x -60 -y 2010 -defaultsOSRD
+preplace portBus HDMI_RX_LS_OE -pg 1 -lvl 14 -x 5730 -y 200 -defaultsOSRD
+preplace portBus HDMI_TX_DAT_N_OUT -pg 1 -lvl 14 -x 5730 -y 1960 -defaultsOSRD
+preplace portBus HDMI_TX_DAT_P_OUT -pg 1 -lvl 14 -x 5730 -y 1980 -defaultsOSRD
+preplace portBus IDT_8T49N241_RST_OUT -pg 1 -lvl 14 -x 5730 -y 100 -defaultsOSRD
+preplace portBus TX_EN_OUT -pg 1 -lvl 14 -x 5730 -y 2260 -defaultsOSRD
+preplace portBus pmod0 -pg 1 -lvl 14 -x 5730 -y 1090 -defaultsOSRD
+preplace portBus pmod1 -pg 1 -lvl 14 -x 5730 -y 780 -defaultsOSRD
+preplace inst address_remap_0 -pg 1 -lvl 9 -x 3190 -y 690 -defaultsOSRD
+preplace inst axi_intc_0 -pg 1 -lvl 13 -x 5430 -y 910 -defaultsOSRD
+preplace inst axi_interconnect -pg 1 -lvl 12 -x 4790 -y 480 -defaultsOSRD
+preplace inst axi_interconnect_0 -pg 1 -lvl 8 -x 2780 -y 870 -defaultsOSRD
+preplace inst axi_mem_intercon -pg 1 -lvl 9 -x 3190 -y 1780 -defaultsOSRD
+preplace inst axi_mem_intercon_1 -pg 1 -lvl 9 -x 3190 -y 1530 -defaultsOSRD
+preplace inst fmch_axi_iic -pg 1 -lvl 13 -x 5430 -y 480 -defaultsOSRD
+preplace inst gpio_btns -pg 1 -lvl 13 -x 5430 -y 1560 -defaultsOSRD
+preplace inst gpio_leds -pg 1 -lvl 13 -x 5430 -y 620 -defaultsOSRD
+preplace inst gpio_sws -pg 1 -lvl 13 -x 5430 -y 1210 -defaultsOSRD
+preplace inst iop_pmod0 -pg 1 -lvl 7 -x 2310 -y 990 -defaultsOSRD
+preplace inst iop_pmod1 -pg 1 -lvl 7 -x 2310 -y 710 -defaultsOSRD
+preplace inst mb_iop_pmod0_intr_ack -pg 1 -lvl 1 -x 190 -y 1060 -defaultsOSRD
+preplace inst mb_iop_pmod0_reset -pg 1 -lvl 1 -x 190 -y 960 -defaultsOSRD
+preplace inst mb_iop_pmod1_intr_ack -pg 1 -lvl 1 -x 190 -y 580 -defaultsOSRD
+preplace inst mb_iop_pmod1_reset -pg 1 -lvl 1 -x 190 -y 860 -defaultsOSRD
+preplace inst mdm -pg 1 -lvl 5 -x 1570 -y 770 -defaultsOSRD
+preplace inst pmod0_buf -pg 1 -lvl 13 -x 5430 -y 1080 -defaultsOSRD
+preplace inst pmod1_buf -pg 1 -lvl 13 -x 5430 -y 770 -defaultsOSRD
+preplace inst proc_sys_reset_0 -pg 1 -lvl 1 -x 190 -y 720 -defaultsOSRD
+preplace inst proc_sys_reset_1 -pg 1 -lvl 7 -x 2310 -y 1510 -defaultsOSRD
+preplace inst proc_sys_reset_2 -pg 1 -lvl 12 -x 4790 -y 1660 -defaultsOSRD
+preplace inst proc_sys_reset_3 -pg 1 -lvl 12 -x 4790 -y 1330 -defaultsOSRD
+preplace inst ps_e_0 -pg 1 -lvl 11 -x 4200 -y 1220 -defaultsOSRD
+preplace inst reset_control -pg 1 -lvl 13 -x 5430 -y 340 -defaultsOSRD
+preplace inst shutdown_HP0_FPD -pg 1 -lvl 10 -x 3620 -y 1220 -defaultsOSRD
+preplace inst shutdown_HP2_FPD -pg 1 -lvl 10 -x 3620 -y 1520 -defaultsOSRD
+preplace inst shutdown_LPD -pg 1 -lvl 10 -x 3620 -y 830 -defaultsOSRD
+preplace inst vcc_const -pg 1 -lvl 12 -x 4790 -y 2090 -defaultsOSRD
+preplace inst video -pg 1 -lvl 13 -x 5430 -y 1990 -defaultsOSRD
+preplace inst xlconcat0 -pg 1 -lvl 11 -x 4200 -y 1620 -defaultsOSRD
+preplace inst xlconcat_0 -pg 1 -lvl 9 -x 3190 -y 1020 -defaultsOSRD
+preplace inst xlconcat_1 -pg 1 -lvl 9 -x 3190 -y 1260 -defaultsOSRD
+preplace inst xlslice_0 -pg 1 -lvl 13 -x 5430 -y 100 -defaultsOSRD
+preplace inst xlslice_1 -pg 1 -lvl 13 -x 5430 -y 200 -defaultsOSRD
+preplace inst DOOOM_WRAP_0 -pg 1 -lvl 1 -x 190 -y 1490 -defaultsOSRD
+preplace inst blk_mem_gen_0 -pg 1 -lvl 6 -x 1900 -y 1690 -defaultsOSRD
+preplace inst slave_bram_connection_0 -pg 1 -lvl 2 -x 580 -y 1470 -defaultsOSRD
+preplace inst xlconstant_0 -pg 1 -lvl 3 -x 860 -y 1260 -defaultsOSRD
+preplace inst axi_bram_ctrl_0 -pg 1 -lvl 4 -x 1200 -y 1780 -defaultsOSRD
+preplace netloc ARESETN_1 1 7 2 NJ 1530 2950
+preplace netloc DOOOM_WRAP_0_qspi_out 1 1 1 390 1390n
+preplace netloc Net 1 13 1 NJ 1090
+preplace netloc Net1 1 13 1 NJ 780
+preplace netloc Net3 1 0 2 -10 1370 NJ
+preplace netloc axi_bram_ctrl_0_bram_addr_b 1 4 2 1370 1700 NJ
+preplace netloc axi_bram_ctrl_0_bram_clk_b 1 4 2 1380 1720 NJ
+preplace netloc axi_bram_ctrl_0_bram_en_b 1 4 2 1410 1780 NJ
+preplace netloc axi_bram_ctrl_0_bram_rst_b 1 4 2 1420 1800 NJ
+preplace netloc axi_bram_ctrl_0_bram_we_b 1 4 2 1430 1820 NJ
+preplace netloc axi_bram_ctrl_0_bram_wrdata_b 1 4 2 1390 1740 NJ
+preplace netloc axi_gpio_0_gpio_io_o 1 12 2 5220 260 5660
+preplace netloc axi_intc_0_irq 1 8 6 3040 840 3390J 1000 NJ 1000 NJ 1000 NJ 1000 5660
+preplace netloc axi_vdma_0_mm2s_introut 1 10 4 3890 2290 NJ 2290 NJ 2290 5660
+preplace netloc axi_vdma_0_s2mm_introut 1 10 4 3890 1480 NJ 1480 NJ 1480 5650
+preplace netloc blk_mem_gen_0_douta 1 1 5 400 1650 NJ 1650 1030 1640 N 1640 NJ
+preplace netloc blk_mem_gen_0_doutb 1 4 2 1400 1760 NJ
+preplace netloc data_i_1 1 6 8 2120 850 2530J 1040 2970J 860 3370J 1010 NJ 1010 4550J 1020 5130J 1010 5660
+preplace netloc data_i_2 1 6 8 2130 570 NJ 570 NJ 570 NJ 570 NJ 570 4580J 990 5030J 700 5660
+preplace netloc gpio_btns_ip2intc_irpt 1 10 4 3840 1450 NJ 1450 NJ 1450 5660
+preplace netloc gpio_sws_ip2intc_irpt 1 10 4 3850 1430 NJ 1430 NJ 1430 5660
+preplace netloc mb_pmod1_intr_ack_Dout 1 1 6 NJ 580 N 580 N 580 N 580 NJ 580 2080
+preplace netloc mb_pmod1_reset_Dout 1 1 6 390J 750 N 750 N 750 1370 680 NJ 680 N
+preplace netloc mdm_0_Debug_SYS_Rst 1 5 2 N 790 2100
+preplace netloc net_bdry_in_HDMI_RX_CLK_N_IN 1 0 13 NJ 1950 NJ 1950 N 1950 N 1950 N 1950 NJ 1950 N 1950 NJ 1950 NJ 1950 NJ 1950 NJ 1950 NJ 1950 NJ
+preplace netloc net_bdry_in_HDMI_RX_CLK_P_IN 1 0 13 NJ 1970 NJ 1970 N 1970 N 1970 N 1970 NJ 1970 N 1970 NJ 1970 NJ 1970 NJ 1970 NJ 1970 NJ 1970 NJ
+preplace netloc net_bdry_in_HDMI_RX_DAT_N_IN 1 0 13 NJ 1990 NJ 1990 N 1990 N 1990 N 1990 NJ 1990 N 1990 NJ 1990 NJ 1990 NJ 1990 NJ 1990 NJ 1990 NJ
+preplace netloc net_bdry_in_HDMI_RX_DAT_P_IN 1 0 13 NJ 2010 NJ 2010 N 2010 N 2010 N 2010 NJ 2010 N 2010 NJ 2010 NJ 2010 NJ 2010 NJ 2010 NJ 2010 NJ
+preplace netloc net_bdry_in_IDT_8T49N241_LOL_IN 1 0 13 NJ 2030 NJ 2030 N 2030 N 2030 N 2030 NJ 2030 N 2030 NJ 2030 NJ 2030 NJ 2030 NJ 2030 NJ 2030 NJ
+preplace netloc net_bdry_in_RX_DET_IN 1 0 13 -40J 2020 NJ 2020 N 2020 N 2020 N 2020 NJ 2020 N 2020 NJ 2020 NJ 2020 NJ 2020 NJ 2020 NJ 2020 5040J
+preplace netloc net_bdry_in_TX_HPD_IN 1 0 13 NJ 2140 NJ 2140 N 2140 N 2140 N 2140 NJ 2140 2130 2150 NJ 2150 NJ 2150 NJ 2150 NJ 2150 NJ 2150 5020J
+preplace netloc net_bdry_in_TX_REFCLK_N_IN 1 0 13 NJ 2160 NJ 2160 N 2160 N 2160 N 2160 NJ 2160 N 2160 NJ 2160 NJ 2160 NJ 2160 NJ 2160 NJ 2160 5220J
+preplace netloc net_bdry_in_TX_REFCLK_P_IN 1 0 13 NJ 2180 NJ 2180 N 2180 N 2180 N 2180 NJ 2180 2030 2170 NJ 2170 NJ 2170 NJ 2170 NJ 2170 NJ 2170 5010J
+preplace netloc net_bdry_in_reset 1 0 12 -40 500 NJ 500 N 500 N 500 N 500 N 500 2060 1390 NJ 1390 NJ 1390 NJ 1390 NJ 1390 4610
+preplace netloc net_rst_processor_1_100M_interconnect_aresetn 1 1 11 390J 570 N 570 N 570 N 570 NJ 570 2030 560 2590 100 NJ 100 NJ 100 NJ 100 N
+preplace netloc net_v_hdmi_rx_ss_hpd 1 13 1 NJ 2000
+preplace netloc net_v_hdmi_rx_ss_irq 1 10 4 3880 2300 NJ 2300 NJ 2300 5700
+preplace netloc net_v_hdmi_tx_ss_irq 1 10 4 3870 2310 NJ 2310 NJ 2310 5690
+preplace netloc net_vcc_const_dout 1 12 2 4990 2280 5710J
+preplace netloc net_vid_phy_controller_irq 1 10 4 3860 2320 NJ 2320 NJ 2320 5680
+preplace netloc net_vid_phy_controller_phy_txn_out 1 13 1 NJ 1960
+preplace netloc net_vid_phy_controller_phy_txp_out 1 13 1 NJ 1980
+preplace netloc net_vid_phy_controller_rx_tmds_clk_n 1 13 1 NJ 2020
+preplace netloc net_vid_phy_controller_rx_tmds_clk_p 1 13 1 NJ 2040
+preplace netloc net_vid_phy_controller_tx_tmds_clk_n 1 13 1 NJ 1920
+preplace netloc net_vid_phy_controller_tx_tmds_clk_p 1 13 1 NJ 1940
+preplace netloc net_zynq_us_pl_resetn0 1 0 12 -20 510 NJ 510 N 510 N 510 N 510 N 510 2040 1650 NJ 1650 NJ 1650 NJ 1650 3830J 1470 4530
+preplace netloc net_zynq_us_ss_0_clk_out2 1 6 7 2110 1410 NJ 1410 3000 1410 3410 1380 3850 1380 4560 1230 5050J
+preplace netloc net_zynq_us_ss_0_dcm_locked 1 7 6 NJ 1550 2960 1660 3430 1660 3780J 1460 4600 1470 5030J
+preplace netloc net_zynq_us_ss_0_peripheral_aresetn 1 1 12 NJ 760 N 760 N 760 1380 690 N 690 2090 580 2620 580 NJ 580 NJ 580 NJ 580 4590 0 5110
+preplace netloc net_zynq_us_ss_0_s_axi_aclk 1 0 13 -30 1290 400J 1290 760 1320 1020 1320 N 1320 1770 980 2070 840 2580 1050 2960 810 3410 1050 3880 1050 4540 1220 5190
+preplace netloc pmod0_data_o 1 7 6 2510 1060 2990J 850 3350J 1060 NJ 1060 NJ 1060 5160J
+preplace netloc pmod0_intr_req 1 7 4 2500 1070 2980J 830 3420J 990 3800J
+preplace netloc pmod0_intr_req_Dout 1 1 6 NJ 1060 N 1060 N 1060 N 1060 NJ 1060 2050
+preplace netloc pmod0_peripheral_aresetn 1 7 1 2570 880n
+preplace netloc pmod0_reset_Dout 1 1 6 NJ 960 N 960 N 960 N 960 NJ 960 N
+preplace netloc pmod0_tri_o 1 7 6 2490 1080 3030J 870 3340J 1070 NJ 1070 NJ 1070 NJ
+preplace netloc pmod1_data_o 1 7 6 2600 560 NJ 560 NJ 560 NJ 560 4520J 1030 5090J
+preplace netloc pmod1_intr_req 1 7 4 2610 590 NJ 590 NJ 590 3820J
+preplace netloc pmod1_peripheral_aresetn 1 7 3 2520 1090 3020 820 3430
+preplace netloc pmod1_tri_o 1 7 6 2600 720 2970J 790 3420J 700 NJ 700 4570J 1010 5070J
+preplace netloc slave_bram_connection_0_miso 1 0 3 -10 1660 NJ 1660 760
+preplace netloc slave_bram_connection_0_rx_addr 1 2 4 NJ 1450 N 1450 N 1450 1700
+preplace netloc slave_bram_connection_0_rx_normal_data 1 2 4 NJ 1470 N 1470 N 1470 1680
+preplace netloc xlconcat0_dout 1 11 2 4540J 1560 5150
+preplace netloc xlconcat_0_dout 1 9 2 NJ 1020 3790J
+preplace netloc xlconcat_1_dout 1 9 2 3340J 1350 3840J
+preplace netloc xlconstant_0_dout 1 3 3 NJ 1260 N 1260 1690
+preplace netloc xlslice_0_Dout 1 13 1 NJ 100
+preplace netloc xlslice_1_Dout 1 13 1 NJ 200
+preplace netloc zynq_us_emio_gpio_o 1 0 12 -10 520 NJ 520 N 520 N 520 N 520 NJ 520 N 520 NJ 520 NJ 520 NJ 520 NJ 520 4510
+preplace netloc zynq_us_pl_clk2 1 11 1 4550 1270n
+preplace netloc zynq_us_pl_clk3 1 11 1 N 1290
+preplace netloc address_remap_0_M_AXI_out 1 9 1 3450 690n
+preplace netloc axi_gpio_0_GPIO 1 13 1 NJ 1200
+preplace netloc axi_gpio_0_GPIO1 1 13 1 NJ 620
+preplace netloc axi_gpio_0_GPIO2 1 13 1 NJ 1550
+preplace netloc axi_interconnect_0_M00_AXI 1 8 1 2930 650n
+preplace netloc axi_interconnect_M05_AXI 1 12 1 5210 400n
+preplace netloc axi_interconnect_M06_AXI 1 12 1 5100 320n
+preplace netloc axi_interconnect_M07_AXI 1 12 1 5170 440n
+preplace netloc axi_interconnect_M08_AXI 1 12 1 5100 460n
+preplace netloc axi_interconnect_M09_AXI 1 12 1 5080 480n
+preplace netloc axi_interconnect_M10_AXI 1 12 1 5060 500n
+preplace netloc axi_interconnect_M11_AXI 1 6 7 2130 860 2540J 1020 3010J 890 3360J 970 NJ 970 NJ 970 5010
+preplace netloc axi_interconnect_M12_AXI 1 6 7 2110 830 2550J 1030 3000J 880 3380J 960 NJ 960 NJ 960 4990
+preplace netloc axi_interconnect_M13_AXI 1 12 1 5180 560n
+preplace netloc axi_interconnect_M14_AXI 1 12 1 5140 580n
+preplace netloc axi_interconnect_M15_AXI 1 12 1 N 600
+preplace netloc axi_interconnect_M16_AXI 1 9 4 3460 1370 NJ 1370 4520J 1200 5020
+preplace netloc axi_interconnect_M17_AXI 1 9 4 3460 980 NJ 980 NJ 980 4970
+preplace netloc axi_interconnect_M18_AXI 1 9 4 3440 1360 NJ 1360 4590J 1210 4980
+preplace netloc axi_mem_intercon_1_M00_AXI 1 9 1 3380 1510n
+preplace netloc axi_mem_intercon_M00_AXI 1 9 1 3360 1210n
+preplace netloc axi_vdma_0_M_AXI_MM2S 1 8 6 2990 2270 NJ 2270 NJ 2270 NJ 2270 NJ 2270 5670
+preplace netloc axi_vdma_0_M_AXI_S2MM 1 8 6 3040 2260 NJ 2260 NJ 2260 NJ 2260 NJ 2260 5640
+preplace netloc intf_net_axi_interconnect_M04_AXI 1 12 1 5220 380n
+preplace netloc intf_net_bdry_in_DRU_CLK_IN 1 0 13 NJ 1930 NJ 1930 N 1930 N 1930 N 1930 NJ 1930 2030 1900 NJ 1900 NJ 1900 3430J 1770 NJ 1770 NJ 1770 NJ
+preplace netloc intf_net_v_hdmi_rx_ss_DDC_OUT 1 13 1 NJ 1880
+preplace netloc intf_net_v_hdmi_tx_ss_DDC_OUT 1 13 1 NJ 1900
+preplace netloc intf_net_zynq_us_M_AXI_HPM0_LPD 1 11 1 4530 60n
+preplace netloc intf_net_zynq_us_ss_0_IIC 1 13 1 NJ 460
+preplace netloc intf_net_zynq_us_ss_0_M00_AXI 1 12 1 5200 300n
+preplace netloc intf_net_zynq_us_ss_0_M01_AXI 1 12 1 5000 320n
+preplace netloc intf_net_zynq_us_ss_0_M02_AXI 1 12 1 5120 340n
+preplace netloc mdm_0_MBDEBUG_0 1 5 2 N 750 2050
+preplace netloc mdm_0_MBDEBUG_1 1 5 2 1710 640 N
+preplace netloc pmod0_M_AXI 1 7 1 2560 780n
+preplace netloc pmod1_M_AXI 1 7 1 2630 670n
+preplace netloc pr_axi_shutdown_mana_0_M_AXI 1 10 1 3850 760n
+preplace netloc shutdown_HP0_M_AXI 1 10 1 3780 1140n
+preplace netloc shutdown_HP2_M_AXI 1 10 1 3810 1160n
+preplace netloc zynq_us_ss_0_M03_AXI 1 12 1 5040 360n
+levelinfo -pg 1 -60 190 580 860 1200 1570 1900 2310 2780 3190 3620 4200 4790 5430 5730
+pagesize -pg 1 -db -bbox -sgen -290 -110 6000 2330
+"
+}
+0
