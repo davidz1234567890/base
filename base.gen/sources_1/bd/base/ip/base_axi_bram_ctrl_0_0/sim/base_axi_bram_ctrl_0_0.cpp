@@ -100,7 +100,7 @@ void base_axi_bram_ctrl_0_0::before_end_of_elaboration()
   // 'S_AXI' transactor parameters
     xsc::common_cpp::properties S_AXI_transactor_param_props;
     S_AXI_transactor_param_props.addLong("DATA_WIDTH", "32");
-    S_AXI_transactor_param_props.addLong("FREQ_HZ", "99999001");
+    S_AXI_transactor_param_props.addLong("FREQ_HZ", "299997009");
     S_AXI_transactor_param_props.addLong("ID_WIDTH", "0");
     S_AXI_transactor_param_props.addLong("ADDR_WIDTH", "15");
     S_AXI_transactor_param_props.addLong("AWUSER_WIDTH", "0");
@@ -117,10 +117,10 @@ void base_axi_bram_ctrl_0_0::before_end_of_elaboration()
     S_AXI_transactor_param_props.addLong("HAS_WSTRB", "1");
     S_AXI_transactor_param_props.addLong("HAS_BRESP", "1");
     S_AXI_transactor_param_props.addLong("HAS_RRESP", "1");
-    S_AXI_transactor_param_props.addLong("SUPPORTS_NARROW_BURST", "1");
-    S_AXI_transactor_param_props.addLong("NUM_READ_OUTSTANDING", "2");
+    S_AXI_transactor_param_props.addLong("SUPPORTS_NARROW_BURST", "0");
+    S_AXI_transactor_param_props.addLong("NUM_READ_OUTSTANDING", "16");
     S_AXI_transactor_param_props.addLong("NUM_WRITE_OUTSTANDING", "2");
-    S_AXI_transactor_param_props.addLong("MAX_BURST_LENGTH", "256");
+    S_AXI_transactor_param_props.addLong("MAX_BURST_LENGTH", "16");
     S_AXI_transactor_param_props.addLong("NUM_READ_THREADS", "1");
     S_AXI_transactor_param_props.addLong("NUM_WRITE_THREADS", "1");
     S_AXI_transactor_param_props.addLong("RUSER_BITS_PER_BYTE", "0");
@@ -130,7 +130,7 @@ void base_axi_bram_ctrl_0_0::before_end_of_elaboration()
     S_AXI_transactor_param_props.addFloat("PHASE", "0.0");
     S_AXI_transactor_param_props.addString("PROTOCOL", "AXI4");
     S_AXI_transactor_param_props.addString("READ_WRITE_MODE", "READ_WRITE");
-    S_AXI_transactor_param_props.addString("CLK_DOMAIN", "base_ps_e_0_0_pl_clk0");
+    S_AXI_transactor_param_props.addString("CLK_DOMAIN", "base_ps_e_0_0_pl_clk1");
 
     mp_S_AXI_transactor = new xtlm::xaximm_pin2xtlm_t<32,15,1,1,1,1,1,1>("S_AXI_transactor", S_AXI_transactor_param_props);
 
@@ -226,7 +226,7 @@ void base_axi_bram_ctrl_0_0::before_end_of_elaboration()
   // 'S_AXI' transactor parameters
     xsc::common_cpp::properties S_AXI_transactor_param_props;
     S_AXI_transactor_param_props.addLong("DATA_WIDTH", "32");
-    S_AXI_transactor_param_props.addLong("FREQ_HZ", "99999001");
+    S_AXI_transactor_param_props.addLong("FREQ_HZ", "299997009");
     S_AXI_transactor_param_props.addLong("ID_WIDTH", "0");
     S_AXI_transactor_param_props.addLong("ADDR_WIDTH", "15");
     S_AXI_transactor_param_props.addLong("AWUSER_WIDTH", "0");
@@ -243,10 +243,10 @@ void base_axi_bram_ctrl_0_0::before_end_of_elaboration()
     S_AXI_transactor_param_props.addLong("HAS_WSTRB", "1");
     S_AXI_transactor_param_props.addLong("HAS_BRESP", "1");
     S_AXI_transactor_param_props.addLong("HAS_RRESP", "1");
-    S_AXI_transactor_param_props.addLong("SUPPORTS_NARROW_BURST", "1");
-    S_AXI_transactor_param_props.addLong("NUM_READ_OUTSTANDING", "2");
+    S_AXI_transactor_param_props.addLong("SUPPORTS_NARROW_BURST", "0");
+    S_AXI_transactor_param_props.addLong("NUM_READ_OUTSTANDING", "16");
     S_AXI_transactor_param_props.addLong("NUM_WRITE_OUTSTANDING", "2");
-    S_AXI_transactor_param_props.addLong("MAX_BURST_LENGTH", "256");
+    S_AXI_transactor_param_props.addLong("MAX_BURST_LENGTH", "16");
     S_AXI_transactor_param_props.addLong("NUM_READ_THREADS", "1");
     S_AXI_transactor_param_props.addLong("NUM_WRITE_THREADS", "1");
     S_AXI_transactor_param_props.addLong("RUSER_BITS_PER_BYTE", "0");
@@ -256,7 +256,7 @@ void base_axi_bram_ctrl_0_0::before_end_of_elaboration()
     S_AXI_transactor_param_props.addFloat("PHASE", "0.0");
     S_AXI_transactor_param_props.addString("PROTOCOL", "AXI4");
     S_AXI_transactor_param_props.addString("READ_WRITE_MODE", "READ_WRITE");
-    S_AXI_transactor_param_props.addString("CLK_DOMAIN", "base_ps_e_0_0_pl_clk0");
+    S_AXI_transactor_param_props.addString("CLK_DOMAIN", "base_ps_e_0_0_pl_clk1");
 
     mp_S_AXI_transactor = new xtlm::xaximm_pin2xtlm_t<32,15,1,1,1,1,1,1>("S_AXI_transactor", S_AXI_transactor_param_props);
 
@@ -352,7 +352,7 @@ void base_axi_bram_ctrl_0_0::before_end_of_elaboration()
   // 'S_AXI' transactor parameters
     xsc::common_cpp::properties S_AXI_transactor_param_props;
     S_AXI_transactor_param_props.addLong("DATA_WIDTH", "32");
-    S_AXI_transactor_param_props.addLong("FREQ_HZ", "99999001");
+    S_AXI_transactor_param_props.addLong("FREQ_HZ", "299997009");
     S_AXI_transactor_param_props.addLong("ID_WIDTH", "0");
     S_AXI_transactor_param_props.addLong("ADDR_WIDTH", "15");
     S_AXI_transactor_param_props.addLong("AWUSER_WIDTH", "0");
@@ -369,10 +369,10 @@ void base_axi_bram_ctrl_0_0::before_end_of_elaboration()
     S_AXI_transactor_param_props.addLong("HAS_WSTRB", "1");
     S_AXI_transactor_param_props.addLong("HAS_BRESP", "1");
     S_AXI_transactor_param_props.addLong("HAS_RRESP", "1");
-    S_AXI_transactor_param_props.addLong("SUPPORTS_NARROW_BURST", "1");
-    S_AXI_transactor_param_props.addLong("NUM_READ_OUTSTANDING", "2");
+    S_AXI_transactor_param_props.addLong("SUPPORTS_NARROW_BURST", "0");
+    S_AXI_transactor_param_props.addLong("NUM_READ_OUTSTANDING", "16");
     S_AXI_transactor_param_props.addLong("NUM_WRITE_OUTSTANDING", "2");
-    S_AXI_transactor_param_props.addLong("MAX_BURST_LENGTH", "256");
+    S_AXI_transactor_param_props.addLong("MAX_BURST_LENGTH", "16");
     S_AXI_transactor_param_props.addLong("NUM_READ_THREADS", "1");
     S_AXI_transactor_param_props.addLong("NUM_WRITE_THREADS", "1");
     S_AXI_transactor_param_props.addLong("RUSER_BITS_PER_BYTE", "0");
@@ -382,7 +382,7 @@ void base_axi_bram_ctrl_0_0::before_end_of_elaboration()
     S_AXI_transactor_param_props.addFloat("PHASE", "0.0");
     S_AXI_transactor_param_props.addString("PROTOCOL", "AXI4");
     S_AXI_transactor_param_props.addString("READ_WRITE_MODE", "READ_WRITE");
-    S_AXI_transactor_param_props.addString("CLK_DOMAIN", "base_ps_e_0_0_pl_clk0");
+    S_AXI_transactor_param_props.addString("CLK_DOMAIN", "base_ps_e_0_0_pl_clk1");
 
     mp_S_AXI_transactor = new xtlm::xaximm_pin2xtlm_t<32,15,1,1,1,1,1,1>("S_AXI_transactor", S_AXI_transactor_param_props);
 
@@ -467,7 +467,7 @@ base_axi_bram_ctrl_0_0::base_axi_bram_ctrl_0_0(const sc_core::sc_module_name& nm
   // configure S_AXI_transactor
     xsc::common_cpp::properties S_AXI_transactor_param_props;
     S_AXI_transactor_param_props.addLong("DATA_WIDTH", "32");
-    S_AXI_transactor_param_props.addLong("FREQ_HZ", "99999001");
+    S_AXI_transactor_param_props.addLong("FREQ_HZ", "299997009");
     S_AXI_transactor_param_props.addLong("ID_WIDTH", "0");
     S_AXI_transactor_param_props.addLong("ADDR_WIDTH", "15");
     S_AXI_transactor_param_props.addLong("AWUSER_WIDTH", "0");
@@ -484,10 +484,10 @@ base_axi_bram_ctrl_0_0::base_axi_bram_ctrl_0_0(const sc_core::sc_module_name& nm
     S_AXI_transactor_param_props.addLong("HAS_WSTRB", "1");
     S_AXI_transactor_param_props.addLong("HAS_BRESP", "1");
     S_AXI_transactor_param_props.addLong("HAS_RRESP", "1");
-    S_AXI_transactor_param_props.addLong("SUPPORTS_NARROW_BURST", "1");
-    S_AXI_transactor_param_props.addLong("NUM_READ_OUTSTANDING", "2");
+    S_AXI_transactor_param_props.addLong("SUPPORTS_NARROW_BURST", "0");
+    S_AXI_transactor_param_props.addLong("NUM_READ_OUTSTANDING", "16");
     S_AXI_transactor_param_props.addLong("NUM_WRITE_OUTSTANDING", "2");
-    S_AXI_transactor_param_props.addLong("MAX_BURST_LENGTH", "256");
+    S_AXI_transactor_param_props.addLong("MAX_BURST_LENGTH", "16");
     S_AXI_transactor_param_props.addLong("NUM_READ_THREADS", "1");
     S_AXI_transactor_param_props.addLong("NUM_WRITE_THREADS", "1");
     S_AXI_transactor_param_props.addLong("RUSER_BITS_PER_BYTE", "0");
@@ -497,7 +497,7 @@ base_axi_bram_ctrl_0_0::base_axi_bram_ctrl_0_0(const sc_core::sc_module_name& nm
     S_AXI_transactor_param_props.addFloat("PHASE", "0.0");
     S_AXI_transactor_param_props.addString("PROTOCOL", "AXI4");
     S_AXI_transactor_param_props.addString("READ_WRITE_MODE", "READ_WRITE");
-    S_AXI_transactor_param_props.addString("CLK_DOMAIN", "base_ps_e_0_0_pl_clk0");
+    S_AXI_transactor_param_props.addString("CLK_DOMAIN", "base_ps_e_0_0_pl_clk1");
 
     mp_S_AXI_transactor = new xtlm::xaximm_pin2xtlm_t<32,15,1,1,1,1,1,1>("S_AXI_transactor", S_AXI_transactor_param_props);
   mp_S_AXI_transactor->ARADDR(s_axi_araddr);
@@ -594,7 +594,7 @@ base_axi_bram_ctrl_0_0::base_axi_bram_ctrl_0_0(const sc_core::sc_module_name& nm
   // configure S_AXI_transactor
     xsc::common_cpp::properties S_AXI_transactor_param_props;
     S_AXI_transactor_param_props.addLong("DATA_WIDTH", "32");
-    S_AXI_transactor_param_props.addLong("FREQ_HZ", "99999001");
+    S_AXI_transactor_param_props.addLong("FREQ_HZ", "299997009");
     S_AXI_transactor_param_props.addLong("ID_WIDTH", "0");
     S_AXI_transactor_param_props.addLong("ADDR_WIDTH", "15");
     S_AXI_transactor_param_props.addLong("AWUSER_WIDTH", "0");
@@ -611,10 +611,10 @@ base_axi_bram_ctrl_0_0::base_axi_bram_ctrl_0_0(const sc_core::sc_module_name& nm
     S_AXI_transactor_param_props.addLong("HAS_WSTRB", "1");
     S_AXI_transactor_param_props.addLong("HAS_BRESP", "1");
     S_AXI_transactor_param_props.addLong("HAS_RRESP", "1");
-    S_AXI_transactor_param_props.addLong("SUPPORTS_NARROW_BURST", "1");
-    S_AXI_transactor_param_props.addLong("NUM_READ_OUTSTANDING", "2");
+    S_AXI_transactor_param_props.addLong("SUPPORTS_NARROW_BURST", "0");
+    S_AXI_transactor_param_props.addLong("NUM_READ_OUTSTANDING", "16");
     S_AXI_transactor_param_props.addLong("NUM_WRITE_OUTSTANDING", "2");
-    S_AXI_transactor_param_props.addLong("MAX_BURST_LENGTH", "256");
+    S_AXI_transactor_param_props.addLong("MAX_BURST_LENGTH", "16");
     S_AXI_transactor_param_props.addLong("NUM_READ_THREADS", "1");
     S_AXI_transactor_param_props.addLong("NUM_WRITE_THREADS", "1");
     S_AXI_transactor_param_props.addLong("RUSER_BITS_PER_BYTE", "0");
@@ -624,7 +624,7 @@ base_axi_bram_ctrl_0_0::base_axi_bram_ctrl_0_0(const sc_core::sc_module_name& nm
     S_AXI_transactor_param_props.addFloat("PHASE", "0.0");
     S_AXI_transactor_param_props.addString("PROTOCOL", "AXI4");
     S_AXI_transactor_param_props.addString("READ_WRITE_MODE", "READ_WRITE");
-    S_AXI_transactor_param_props.addString("CLK_DOMAIN", "base_ps_e_0_0_pl_clk0");
+    S_AXI_transactor_param_props.addString("CLK_DOMAIN", "base_ps_e_0_0_pl_clk1");
 
     mp_S_AXI_transactor = new xtlm::xaximm_pin2xtlm_t<32,15,1,1,1,1,1,1>("S_AXI_transactor", S_AXI_transactor_param_props);
   mp_S_AXI_transactor->ARADDR(s_axi_araddr);

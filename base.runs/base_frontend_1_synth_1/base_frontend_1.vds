@@ -1,0 +1,287 @@
+#-----------------------------------------------------------
+# Vivado v2024.2 (64-bit)
+# SW Build 5239630 on Fri Nov 08 22:34:34 MST 2024
+# IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
+# SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
+# Start of session at: Sat Apr 18 23:59:07 2026
+# Process ID         : 214625
+# Current directory  : /scratch/base/base.runs/base_frontend_1_synth_1
+# Command line       : vivado -log base_frontend_1.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source base_frontend_1.tcl
+# Log file           : /scratch/base/base.runs/base_frontend_1_synth_1/base_frontend_1.vds
+# Journal file       : /scratch/base/base.runs/base_frontend_1_synth_1/vivado.jou
+# Running On         : ece010.ece.local.cmu.edu
+# Platform           : RedHatEnterprise
+# Operating System   : Red Hat Enterprise Linux release 8.10 (Ootpa)
+# Processor Detail   : Intel(R) Xeon(R) CPU E5-2640 v4 @ 2.40GHz
+# CPU Frequency      : 1198.706 MHz
+# CPU Physical cores : 20
+# CPU Logical cores  : 40
+# Host memory        : 134393 MB
+# Swap memory        : 8589 MB
+# Total Virtual      : 142983 MB
+# Available Virtual  : 127925 MB
+#-----------------------------------------------------------
+source base_frontend_1.tcl -notrace
+create_project: Time (s): cpu = 00:00:09 ; elapsed = 00:00:09 . Memory (MB): peak = 1539.914 ; gain = 116.828 ; free physical = 56508 ; free virtual = 121529
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+WARNING: [IP_Flow 19-3685] Ignored loading user repository '/afs/ece.cmu.edu/usr/dzhang2/PYNQ/boards/ip/hls/color_convert_2/solution1/impl/ip'. The path is contained within another repository.
+INFO: [IP_Flow 19-1700] Loaded user IP repository '/afs/ece.cmu.edu/usr/dzhang2/ip_repo2'.
+INFO: [IP_Flow 19-1700] Loaded user IP repository '/afs/ece.cmu.edu/usr/dzhang2/ip_repo'.
+WARNING: [IP_Flow 19-3685] Ignored loading user repository '/afs/ece.cmu.edu/usr/dzhang2/PYNQ/boards/ip/hls/pixel_pack_2/solution1/impl/ip'. The path is contained within another repository.
+WARNING: [IP_Flow 19-3685] Ignored loading user repository '/afs/ece.cmu.edu/usr/dzhang2/PYNQ/boards/ip/hls/pixel_unpack_2/solution1/impl/ip'. The path is contained within another repository.
+WARNING: [IP_Flow 19-3685] Ignored loading user repository '/afs/ece.cmu.edu/usr/dzhang2/PYNQ/boards/ip/hls/trace_cntrl_32/solution1/impl/ip'. The path is contained within another repository.
+WARNING: [IP_Flow 19-3685] Ignored loading user repository '/afs/ece.cmu.edu/usr/dzhang2/PYNQ/boards/ip/hls/trace_cntrl_64/solution1/impl/ip'. The path is contained within another repository.
+INFO: [IP_Flow 19-1700] Loaded user IP repository '/afs/ece.cmu.edu/usr/dzhang2/PYNQ/boards/ip'.
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository '/afs/ece.cmu.edu/support/xilinx/xilinx.release/Vivado-2024.2/Vivado/2024.2/data/ip'.
+INFO: [IP_Flow 19-6924] IPCACHE: Running cache check for IP inst: base_frontend_1
+Command: synth_design -top base_frontend_1 -part xczu7ev-ffvc1156-2-e -incremental_mode off -mode out_of_context
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xczu7ev'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xczu7ev'
+INFO: [Device 21-403] Loading part xczu7ev-ffvc1156-2-e
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 7 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 215638
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:04 ; elapsed = 00:00:05 . Memory (MB): peak = 2880.273 ; gain = 125.625 ; free physical = 54603 ; free virtual = 119628
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'base_frontend_1' [/scratch/base/base.gen/sources_1/bd/base/ip/base_frontend_1/synth/base_frontend_1.v:53]
+INFO: [Synth 8-6157] synthesizing module 'bd_e030' [/scratch/base/base.gen/sources_1/bd/base/ip/base_frontend_1/bd_0/synth/bd_e030.v:10]
+INFO: [Synth 8-6157] synthesizing module 'bd_e030_axi_crossbar_0' [/scratch/base/base.runs/base_frontend_1_synth_1/.Xil/Vivado-214625-ece010.ece.local.cmu.edu/realtime/bd_e030_axi_crossbar_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'bd_e030_axi_crossbar_0' (0#1) [/scratch/base/base.runs/base_frontend_1_synth_1/.Xil/Vivado-214625-ece010.ece.local.cmu.edu/realtime/bd_e030_axi_crossbar_0_stub.v:6]
+WARNING: [Synth 8-689] width (3) of port connection 'm_axi_arprot' does not match port width (6) of module 'bd_e030_axi_crossbar_0' [/scratch/base/base.gen/sources_1/bd/base/ip/base_frontend_1/bd_0/synth/bd_e030.v:248]
+WARNING: [Synth 8-689] width (3) of port connection 'm_axi_awprot' does not match port width (6) of module 'bd_e030_axi_crossbar_0' [/scratch/base/base.gen/sources_1/bd/base/ip/base_frontend_1/bd_0/synth/bd_e030.v:252]
+INFO: [Synth 8-6157] synthesizing module 'bd_e030_util_vector_logic_0_0' [/scratch/base/base.runs/base_frontend_1_synth_1/.Xil/Vivado-214625-ece010.ece.local.cmu.edu/realtime/bd_e030_util_vector_logic_0_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'bd_e030_util_vector_logic_0_0' (0#1) [/scratch/base/base.runs/base_frontend_1_synth_1/.Xil/Vivado-214625-ece010.ece.local.cmu.edu/realtime/bd_e030_util_vector_logic_0_0_stub.v:6]
+INFO: [Synth 8-6157] synthesizing module 'bd_e030_v_axi4s_vid_out_0' [/scratch/base/base.runs/base_frontend_1_synth_1/.Xil/Vivado-214625-ece010.ece.local.cmu.edu/realtime/bd_e030_v_axi4s_vid_out_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'bd_e030_v_axi4s_vid_out_0' (0#1) [/scratch/base/base.runs/base_frontend_1_synth_1/.Xil/Vivado-214625-ece010.ece.local.cmu.edu/realtime/bd_e030_v_axi4s_vid_out_0_stub.v:6]
+WARNING: [Synth 8-7071] port 'vid_vblank' of module 'bd_e030_v_axi4s_vid_out_0' is unconnected for instance 'v_axi4s_vid_out' [/scratch/base/base.gen/sources_1/bd/base/ip/base_frontend_1/bd_0/synth/bd_e030.v:288]
+WARNING: [Synth 8-7071] port 'vid_hblank' of module 'bd_e030_v_axi4s_vid_out_0' is unconnected for instance 'v_axi4s_vid_out' [/scratch/base/base.gen/sources_1/bd/base/ip/base_frontend_1/bd_0/synth/bd_e030.v:288]
+WARNING: [Synth 8-7071] port 'vid_field_id' of module 'bd_e030_v_axi4s_vid_out_0' is unconnected for instance 'v_axi4s_vid_out' [/scratch/base/base.gen/sources_1/bd/base/ip/base_frontend_1/bd_0/synth/bd_e030.v:288]
+WARNING: [Synth 8-7071] port 'fifo_read_level' of module 'bd_e030_v_axi4s_vid_out_0' is unconnected for instance 'v_axi4s_vid_out' [/scratch/base/base.gen/sources_1/bd/base/ip/base_frontend_1/bd_0/synth/bd_e030.v:288]
+WARNING: [Synth 8-7071] port 'status' of module 'bd_e030_v_axi4s_vid_out_0' is unconnected for instance 'v_axi4s_vid_out' [/scratch/base/base.gen/sources_1/bd/base/ip/base_frontend_1/bd_0/synth/bd_e030.v:288]
+WARNING: [Synth 8-7071] port 'sof_state_out' of module 'bd_e030_v_axi4s_vid_out_0' is unconnected for instance 'v_axi4s_vid_out' [/scratch/base/base.gen/sources_1/bd/base/ip/base_frontend_1/bd_0/synth/bd_e030.v:288]
+WARNING: [Synth 8-7023] instance 'v_axi4s_vid_out' of module 'bd_e030_v_axi4s_vid_out_0' has 32 connections declared, but only 26 given [/scratch/base/base.gen/sources_1/bd/base/ip/base_frontend_1/bd_0/synth/bd_e030.v:288]
+INFO: [Synth 8-6157] synthesizing module 'bd_e030_v_hdmi_tx_0' [/scratch/base/base.runs/base_frontend_1_synth_1/.Xil/Vivado-214625-ece010.ece.local.cmu.edu/realtime/bd_e030_v_hdmi_tx_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'bd_e030_v_hdmi_tx_0' (0#1) [/scratch/base/base.runs/base_frontend_1_synth_1/.Xil/Vivado-214625-ece010.ece.local.cmu.edu/realtime/bd_e030_v_hdmi_tx_0_stub.v:6]
+WARNING: [Synth 8-7071] port 'm_axis_hdcp_aresetn' of module 'bd_e030_v_hdmi_tx_0' is unconnected for instance 'v_hdmi_tx' [/scratch/base/base.gen/sources_1/bd/base/ip/base_frontend_1/bd_0/synth/bd_e030.v:315]
+WARNING: [Synth 8-7071] port 'm_axis_hdcp_aclk' of module 'bd_e030_v_hdmi_tx_0' is unconnected for instance 'v_hdmi_tx' [/scratch/base/base.gen/sources_1/bd/base/ip/base_frontend_1/bd_0/synth/bd_e030.v:315]
+WARNING: [Synth 8-7071] port 'm_axis_hdcp_aclken' of module 'bd_e030_v_hdmi_tx_0' is unconnected for instance 'v_hdmi_tx' [/scratch/base/base.gen/sources_1/bd/base/ip/base_frontend_1/bd_0/synth/bd_e030.v:315]
+WARNING: [Synth 8-7071] port 'vid_format_out' of module 'bd_e030_v_hdmi_tx_0' is unconnected for instance 'v_hdmi_tx' [/scratch/base/base.gen/sources_1/bd/base/ip/base_frontend_1/bd_0/synth/bd_e030.v:315]
+WARNING: [Synth 8-7071] port 'bridge_yuv420' of module 'bd_e030_v_hdmi_tx_0' is unconnected for instance 'v_hdmi_tx' [/scratch/base/base.gen/sources_1/bd/base/ip/base_frontend_1/bd_0/synth/bd_e030.v:315]
+WARNING: [Synth 8-7071] port 'bridge_pixel_repeat' of module 'bd_e030_v_hdmi_tx_0' is unconnected for instance 'v_hdmi_tx' [/scratch/base/base.gen/sources_1/bd/base/ip/base_frontend_1/bd_0/synth/bd_e030.v:315]
+WARNING: [Synth 8-7023] instance 'v_hdmi_tx' of module 'bd_e030_v_hdmi_tx_0' has 83 connections declared, but only 77 given [/scratch/base/base.gen/sources_1/bd/base/ip/base_frontend_1/bd_0/synth/bd_e030.v:315]
+INFO: [Synth 8-6157] synthesizing module 'bd_e030_v_tc_0' [/scratch/base/base.runs/base_frontend_1_synth_1/.Xil/Vivado-214625-ece010.ece.local.cmu.edu/realtime/bd_e030_v_tc_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'bd_e030_v_tc_0' (0#1) [/scratch/base/base.runs/base_frontend_1_synth_1/.Xil/Vivado-214625-ece010.ece.local.cmu.edu/realtime/bd_e030_v_tc_0_stub.v:6]
+WARNING: [Synth 8-7071] port 'irq' of module 'bd_e030_v_tc_0' is unconnected for instance 'v_tc' [/scratch/base/base.gen/sources_1/bd/base/ip/base_frontend_1/bd_0/synth/bd_e030.v:393]
+WARNING: [Synth 8-7071] port 'fsync_out' of module 'bd_e030_v_tc_0' is unconnected for instance 'v_tc' [/scratch/base/base.gen/sources_1/bd/base/ip/base_frontend_1/bd_0/synth/bd_e030.v:393]
+WARNING: [Synth 8-7023] instance 'v_tc' of module 'bd_e030_v_tc_0' has 34 connections declared, but only 32 given [/scratch/base/base.gen/sources_1/bd/base/ip/base_frontend_1/bd_0/synth/bd_e030.v:393]
+INFO: [Synth 8-6155] done synthesizing module 'bd_e030' (0#1) [/scratch/base/base.gen/sources_1/bd/base/ip/base_frontend_1/bd_0/synth/bd_e030.v:10]
+INFO: [Synth 8-6155] done synthesizing module 'base_frontend_1' (0#1) [/scratch/base/base.gen/sources_1/bd/base/ip/base_frontend_1/synth/base_frontend_1.v:53]
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:06 ; elapsed = 00:00:06 . Memory (MB): peak = 2956.242 ; gain = 201.594 ; free physical = 54563 ; free virtual = 119589
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:06 ; elapsed = 00:00:06 . Memory (MB): peak = 2956.242 ; gain = 201.594 ; free physical = 54563 ; free virtual = 119589
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:06 ; elapsed = 00:00:06 . Memory (MB): peak = 2956.242 ; gain = 201.594 ; free physical = 54563 ; free virtual = 119589
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2956.242 ; gain = 0.000 ; free physical = 54562 ; free virtual = 119588
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [/scratch/base/base.gen/sources_1/bd/base/ip/base_frontend_1/bd_0/ip/ip_0/bd_e030_v_hdmi_tx_0/bd_e030_v_hdmi_tx_0_in_context.xdc] for cell 'inst/v_hdmi_tx'
+Finished Parsing XDC File [/scratch/base/base.gen/sources_1/bd/base/ip/base_frontend_1/bd_0/ip/ip_0/bd_e030_v_hdmi_tx_0/bd_e030_v_hdmi_tx_0_in_context.xdc] for cell 'inst/v_hdmi_tx'
+Parsing XDC File [/scratch/base/base.gen/sources_1/bd/base/ip/base_frontend_1/bd_0/ip/ip_1/bd_e030_v_tc_0/bd_e030_v_tc_0_in_context.xdc] for cell 'inst/v_tc'
+Finished Parsing XDC File [/scratch/base/base.gen/sources_1/bd/base/ip/base_frontend_1/bd_0/ip/ip_1/bd_e030_v_tc_0/bd_e030_v_tc_0_in_context.xdc] for cell 'inst/v_tc'
+Parsing XDC File [/scratch/base/base.gen/sources_1/bd/base/ip/base_frontend_1/bd_0/ip/ip_2/bd_e030_v_axi4s_vid_out_0/bd_e030_v_axi4s_vid_out_0_in_context.xdc] for cell 'inst/v_axi4s_vid_out'
+Finished Parsing XDC File [/scratch/base/base.gen/sources_1/bd/base/ip/base_frontend_1/bd_0/ip/ip_2/bd_e030_v_axi4s_vid_out_0/bd_e030_v_axi4s_vid_out_0_in_context.xdc] for cell 'inst/v_axi4s_vid_out'
+Parsing XDC File [/scratch/base/base.gen/sources_1/bd/base/ip/base_frontend_1/bd_0/ip/ip_3/bd_e030_util_vector_logic_0_0/bd_20f1_inverter_1_0_in_context.xdc] for cell 'inst/util_vector_logic_0'
+Finished Parsing XDC File [/scratch/base/base.gen/sources_1/bd/base/ip/base_frontend_1/bd_0/ip/ip_3/bd_e030_util_vector_logic_0_0/bd_20f1_inverter_1_0_in_context.xdc] for cell 'inst/util_vector_logic_0'
+Parsing XDC File [/scratch/base/base.gen/sources_1/bd/base/ip/base_frontend_1/bd_0/ip/ip_4/bd_e030_axi_crossbar_0/bd_e030_axi_crossbar_0_in_context.xdc] for cell 'inst/axi_crossbar'
+Finished Parsing XDC File [/scratch/base/base.gen/sources_1/bd/base/ip/base_frontend_1/bd_0/ip/ip_4/bd_e030_axi_crossbar_0/bd_e030_axi_crossbar_0_in_context.xdc] for cell 'inst/axi_crossbar'
+Parsing XDC File [/scratch/base/base.gen/sources_1/bd/base/ip/base_frontend_1/base_frontend_1_ooc.xdc] for cell 'inst'
+create_clock: Time (s): cpu = 00:00:06 ; elapsed = 00:00:06 . Memory (MB): peak = 3026.211 ; gain = 0.000 ; free physical = 54676 ; free virtual = 119702
+Finished Parsing XDC File [/scratch/base/base.gen/sources_1/bd/base/ip/base_frontend_1/base_frontend_1_ooc.xdc] for cell 'inst'
+Parsing XDC File [/scratch/base/base.runs/base_frontend_1_synth_1/dont_touch.xdc]
+Finished Parsing XDC File [/scratch/base/base.runs/base_frontend_1_synth_1/dont_touch.xdc]
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3026.211 ; gain = 0.000 ; free physical = 54676 ; free virtual = 119702
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00.05 ; elapsed = 00:00:00.04 . Memory (MB): peak = 3026.211 ; gain = 0.000 ; free physical = 54677 ; free virtual = 119702
+INFO: [Designutils 20-5008] Incremental synthesis strategy off
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:21 ; elapsed = 00:00:22 . Memory (MB): peak = 3026.211 ; gain = 271.562 ; free physical = 54669 ; free virtual = 119697
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xczu7ev-ffvc1156-2-e
+INFO: [Synth 8-6742] Reading net delay rules and data
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:21 ; elapsed = 00:00:22 . Memory (MB): peak = 3034.215 ; gain = 279.566 ; free physical = 54669 ; free virtual = 119697
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+Applied set_property KEEP_HIERARCHY = SOFT for inst. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/v_hdmi_tx. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/v_tc. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/v_axi4s_vid_out. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/util_vector_logic_0. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/axi_crossbar. (constraint file  auto generated constraint).
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:21 ; elapsed = 00:00:22 . Memory (MB): peak = 3034.215 ; gain = 279.566 ; free physical = 54669 ; free virtual = 119697
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:21 ; elapsed = 00:00:22 . Memory (MB): peak = 3034.215 ; gain = 279.566 ; free physical = 54668 ; free virtual = 119697
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 1728 (col length:144)
+BRAMs: 624 (col length: RAMB18 144 RAMB36 72)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-7080] Parallel synthesis criteria is not met
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:23 ; elapsed = 00:00:23 . Memory (MB): peak = 3034.215 ; gain = 279.566 ; free physical = 54655 ; free virtual = 119697
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:34 ; elapsed = 00:00:34 . Memory (MB): peak = 3678.031 ; gain = 923.383 ; free physical = 54058 ; free virtual = 119123
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:34 ; elapsed = 00:00:35 . Memory (MB): peak = 3678.031 ; gain = 923.383 ; free physical = 54057 ; free virtual = 119123
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:34 ; elapsed = 00:00:35 . Memory (MB): peak = 3688.047 ; gain = 933.398 ; free physical = 54048 ; free virtual = 119113
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:37 ; elapsed = 00:00:38 . Memory (MB): peak = 3857.859 ; gain = 1103.211 ; free physical = 53910 ; free virtual = 118975
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:37 ; elapsed = 00:00:38 . Memory (MB): peak = 3857.859 ; gain = 1103.211 ; free physical = 53910 ; free virtual = 118975
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:37 ; elapsed = 00:00:38 . Memory (MB): peak = 3857.859 ; gain = 1103.211 ; free physical = 53910 ; free virtual = 118975
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:37 ; elapsed = 00:00:38 . Memory (MB): peak = 3857.859 ; gain = 1103.211 ; free physical = 53910 ; free virtual = 118975
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:37 ; elapsed = 00:00:38 . Memory (MB): peak = 3857.859 ; gain = 1103.211 ; free physical = 53910 ; free virtual = 118975
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:37 ; elapsed = 00:00:38 . Memory (MB): peak = 3857.859 ; gain = 1103.211 ; free physical = 53910 ; free virtual = 118975
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++------+------------------------------+----------+
+|      |BlackBox name                 |Instances |
++------+------------------------------+----------+
+|1     |bd_e030_axi_crossbar_0        |         1|
+|2     |bd_e030_util_vector_logic_0_0 |         1|
+|3     |bd_e030_v_axi4s_vid_out_0     |         1|
+|4     |bd_e030_v_hdmi_tx_0           |         1|
+|5     |bd_e030_v_tc_0                |         1|
++------+------------------------------+----------+
+
+Report Cell Usage: 
++------+----------------------------+------+
+|      |Cell                        |Count |
++------+----------------------------+------+
+|1     |bd_e030_axi_crossbar        |     1|
+|2     |bd_e030_util_vector_logic_0 |     1|
+|3     |bd_e030_v_axi4s_vid_out     |     1|
+|4     |bd_e030_v_hdmi_tx           |     1|
+|5     |bd_e030_v_tc                |     1|
++------+----------------------------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:37 ; elapsed = 00:00:38 . Memory (MB): peak = 3857.859 ; gain = 1103.211 ; free physical = 53910 ; free virtual = 118975
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 1 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:28 ; elapsed = 00:00:29 . Memory (MB): peak = 3857.859 ; gain = 1033.242 ; free physical = 53909 ; free virtual = 118975
+Synthesis Optimization Complete : Time (s): cpu = 00:00:37 ; elapsed = 00:00:38 . Memory (MB): peak = 3857.859 ; gain = 1103.211 ; free physical = 53909 ; free virtual = 118975
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 3857.859 ; gain = 0.000 ; free physical = 53909 ; free virtual = 118975
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3857.859 ; gain = 0.000 ; free physical = 54074 ; free virtual = 119140
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Synth Design complete | Checksum: 53dbfd28
+INFO: [Common 17-83] Releasing license: Synthesis
+34 Infos, 25 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:49 ; elapsed = 00:00:47 . Memory (MB): peak = 3857.859 ; gain = 2247.125 ; free physical = 54074 ; free virtual = 119139
+INFO: [Common 17-2834] synth_design peak Physical Memory [PSS] (MB): overall = 2833.746; main = 2833.746; forked = 246.680
+INFO: [Common 17-2834] synth_design peak Virtual Memory [VSS] (MB): overall = 4370.969; main = 3784.031; forked = 938.645
+INFO: [Common 17-1381] The checkpoint '/scratch/base/base.runs/base_frontend_1_synth_1/base_frontend_1.dcp' has been generated.
+INFO: [Coretcl 2-1648] Added synthesis output to IP cache for IP base_frontend_1, cache-ID = b9ae6fed084b603d
+INFO: [Coretcl 2-1174] Renamed 6 cell refs.
+INFO: [Common 17-1381] The checkpoint '/scratch/base/base.runs/base_frontend_1_synth_1/base_frontend_1.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file base_frontend_1_utilization_synth.rpt -pb base_frontend_1_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Sun Apr 19 00:00:31 2026...

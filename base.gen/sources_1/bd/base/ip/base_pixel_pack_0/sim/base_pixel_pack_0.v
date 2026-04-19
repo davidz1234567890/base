@@ -170,7 +170,7 @@ output wire stream_out_64_TVALID;
 
 (* SDX_KERNEL = "true" *)
 (* SDX_KERNEL_TYPE = "hls" *)
-(* SDX_KERNEL_SIM_INST = "" *)
+(* SDX_KERNEL_SIM_INST = "inst" *)
   pixel_pack_2 #(
     .C_S_AXI_CONTROL_ADDR_WIDTH(5),
     .C_S_AXI_CONTROL_DATA_WIDTH(32)

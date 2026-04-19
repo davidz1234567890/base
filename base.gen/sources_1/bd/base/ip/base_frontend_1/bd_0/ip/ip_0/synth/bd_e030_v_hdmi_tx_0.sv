@@ -52,8 +52,8 @@
 
 (* X_CORE_INFO = "v_hdmi_tx_v3_0_5,Vivado 2024.2" *)
 (* CHECK_LICENSE_TYPE = "bd_e030_v_hdmi_tx_0,v_hdmi_tx_v3_0_5,{}" *)
-(* CORE_GENERATION_INFO = "bd_e030_v_hdmi_tx_0,v_hdmi_tx_v3_0_5,{x_ipProduct=Vivado 2024.2,x_ipVendor=xilinx.com,x_ipLibrary=ip,x_ipName=v_hdmi_tx,x_ipVersion=3.0,x_ipCoreRevision=5,x_ipLanguage=VERILOG,x_ipSimLanguage=MIXED,C_S_AXI_DATA_WIDTH=32,C_S_AXI_ADDR_WIDTH=9,C_BITS_PER_COMPONENT=8,C_PIXELS_PER_CLOCK=2,C_GT_LANES=2,C_HDCP_IF_ENABLE=0,C_VIDEO_MASK_ENABLE=1,C_DDC2_EN=0,C_VECTOR_DE_ENABLE=0,C_CH_WIDTH=8,C_SIM_SPEEDUP=FALSE,C_SIM_DEVICE_EN=0,C_SIM_DEVICE=VERSAL_AI_CORE_ES1,C_TST_DBG=0,x_ipLicense=v_hdmi@2017.10(design\
-_linking)}" *)
+(* CORE_GENERATION_INFO = "bd_e030_v_hdmi_tx_0,v_hdmi_tx_v3_0_5,{x_ipProduct=Vivado 2024.2,x_ipVendor=xilinx.com,x_ipLibrary=ip,x_ipName=v_hdmi_tx,x_ipVersion=3.0,x_ipCoreRevision=5,x_ipLanguage=VERILOG,x_ipSimLanguage=MIXED,C_S_AXI_DATA_WIDTH=32,C_S_AXI_ADDR_WIDTH=9,C_BITS_PER_COMPONENT=8,C_PIXELS_PER_CLOCK=2,C_GT_LANES=2,C_HDCP_IF_ENABLE=0,C_VIDEO_MASK_ENABLE=1,C_DDC2_EN=0,C_VECTOR_DE_ENABLE=0,C_CH_WIDTH=8,C_SIM_SPEEDUP=FALSE,C_SIM_DEVICE_EN=0,C_SIM_DEVICE=VERSAL_AI_CORE_ES1,C_TST_DBG=0,x_ipLicense=v_hdmi@2017.10(hardwa\
+re_evaluation)}" *)
 (* DowngradeIPIdentifiedWarnings = "yes" *)
 module bd_e030_v_hdmi_tx_0 (
   s_axi_aclk,

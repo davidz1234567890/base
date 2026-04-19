@@ -53,7 +53,7 @@
 (* X_CORE_INFO = "bd_20f1,Vivado 2024.2" *)
 (* CHECK_LICENSE_TYPE = "base_frontend_0,bd_20f1,{}" *)
 (* CORE_GENERATION_INFO = "base_frontend_0,bd_20f1,{x_ipProduct=Vivado 2024.2,x_ipVendor=xilinx.com,x_ipLibrary=ip,x_ipName=v_hdmi_rx_ss,x_ipVersion=3.2,x_ipCoreRevision=11,x_ipLanguage=VERILOG,x_ipSimLanguage=MIXED,Component_Name=base_frontend_0,C_INCLUDE_HDCP_1_4=false,C_INCLUDE_HDCP_2_2=false,C_MAX_BITS_PER_COMPONENT=8,C_INPUT_PIXELS_PER_CLOCK=2,C_EDID_RAM_SIZE=256,C_ADDR_WIDTH=10,C_INCLUDE_LOW_RESO_VID=false,C_VID_INTERFACE=0,C_INCLUDE_YUV420_SUP=false,C_VALIDATION_ENABLE=false,C_HDMI_FAST_SWITCH=true,C_SMARTCONNECT_E\
-NABLE=false,C_HPD_INVERT=false,C_CD_INVERT=true,C_EXDES_TOPOLOGY=0,C_EXDES_TX_PLL_SELECTION=6,C_EXDES_RX_PLL_SELECTION=0,C_EXDES_NIDRU=true,C_HDMI_VERSION=3,C_CH_WIDTH=8,C_ADD_MARK_DBG=0,C_EXDES_AXILITE_FREQ=100,C_RELAX_DVI_CONSTRAINT=0,x_ipLicense=v_hdmi@2017.10(design_linking)}" *)
+NABLE=false,C_HPD_INVERT=false,C_CD_INVERT=true,C_EXDES_TOPOLOGY=0,C_EXDES_TX_PLL_SELECTION=6,C_EXDES_RX_PLL_SELECTION=0,C_EXDES_NIDRU=true,C_HDMI_VERSION=3,C_CH_WIDTH=8,C_ADD_MARK_DBG=0,C_EXDES_AXILITE_FREQ=100,C_RELAX_DVI_CONSTRAINT=0,x_ipLicense=v_hdmi@2017.10(hardware_evaluation)}" *)
 (* DowngradeIPIdentifiedWarnings = "yes" *)
 module base_frontend_0 (
   s_axi_cpu_aclk,

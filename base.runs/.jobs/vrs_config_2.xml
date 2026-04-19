@@ -1,0 +1,253 @@
+<?xml version="1.0"?>
+<Runs Version="1" Minor="0">
+	<Run Id="bd_20f1_v_vid_in_axi4s_0_synth_1" LaunchDir="/scratch/base/base.runs/bd_20f1_v_vid_in_axi4s_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="bd_20f1_inverter_1_0_synth_1" LaunchDir="/scratch/base/base.runs/bd_20f1_inverter_1_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="bd_20f1_v_hdmi_rx_0_synth_1" LaunchDir="/scratch/base/base.runs/bd_20f1_v_hdmi_rx_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="bd_e030_v_axi4s_vid_out_0_synth_1" LaunchDir="/scratch/base/base.runs/bd_e030_v_axi4s_vid_out_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="bd_e030_axi_crossbar_0_synth_1" LaunchDir="/scratch/base/base.runs/bd_e030_axi_crossbar_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="bd_e030_util_vector_logic_0_0_synth_1" LaunchDir="/scratch/base/base.runs/bd_e030_util_vector_logic_0_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado" IsOrderedIPRun="true">
+		<Parent Id="bd_20f1_inverter_1_0_synth_1"/>
+	</Run>
+	<Run Id="bd_e030_v_hdmi_tx_0_synth_1" LaunchDir="/scratch/base/base.runs/bd_e030_v_hdmi_tx_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="bd_e030_v_tc_0_synth_1" LaunchDir="/scratch/base/base.runs/bd_e030_v_tc_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="base_DOOOM_WRAP_0_0_synth_1" LaunchDir="/scratch/base/base.runs/base_DOOOM_WRAP_0_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="base_address_remap_0_0_synth_1" LaunchDir="/scratch/base/base.runs/base_address_remap_0_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="base_axi_bram_ctrl_0_0_synth_1" LaunchDir="/scratch/base/base.runs/base_axi_bram_ctrl_0_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="base_axi_dma_0_0_synth_1" LaunchDir="/scratch/base/base.runs/base_axi_dma_0_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="base_axi_intc_0_0_synth_1" LaunchDir="/scratch/base/base.runs/base_axi_intc_0_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="base_axi_interconnect_0_imp_auto_pc_0_synth_1" LaunchDir="/scratch/base/base.runs/base_axi_interconnect_0_imp_auto_pc_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="base_axi_interconnect_0_imp_auto_us_0_synth_1" LaunchDir="/scratch/base/base.runs/base_axi_interconnect_0_imp_auto_us_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="base_axi_interconnect_0_imp_auto_us_1_synth_1" LaunchDir="/scratch/base/base.runs/base_axi_interconnect_0_imp_auto_us_1_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="base_axi_interconnect_0_imp_auto_us_2_synth_1" LaunchDir="/scratch/base/base.runs/base_axi_interconnect_0_imp_auto_us_2_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado" IsOrderedIPRun="true">
+		<Parent Id="base_axi_interconnect_0_imp_auto_us_1_synth_1"/>
+	</Run>
+	<Run Id="base_axi_interconnect_0_imp_xbar_0_synth_1" LaunchDir="/scratch/base/base.runs/base_axi_interconnect_0_imp_xbar_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="base_axi_interconnect_imp_auto_cc_0_synth_1" LaunchDir="/scratch/base/base.runs/base_axi_interconnect_imp_auto_cc_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="base_axi_interconnect_imp_auto_cc_1_synth_1" LaunchDir="/scratch/base/base.runs/base_axi_interconnect_imp_auto_cc_1_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="base_axi_interconnect_imp_auto_cc_2_synth_1" LaunchDir="/scratch/base/base.runs/base_axi_interconnect_imp_auto_cc_2_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado" IsOrderedIPRun="true">
+		<Parent Id="base_axi_interconnect_imp_auto_cc_1_synth_1"/>
+	</Run>
+	<Run Id="base_axi_interconnect_imp_auto_cc_3_synth_1" LaunchDir="/scratch/base/base.runs/base_axi_interconnect_imp_auto_cc_3_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado" IsOrderedIPRun="true">
+		<Parent Id="base_axi_interconnect_imp_auto_cc_1_synth_1"/>
+	</Run>
+	<Run Id="base_axi_interconnect_imp_auto_cc_4_synth_1" LaunchDir="/scratch/base/base.runs/base_axi_interconnect_imp_auto_cc_4_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="base_axi_interconnect_imp_auto_cc_5_synth_1" LaunchDir="/scratch/base/base.runs/base_axi_interconnect_imp_auto_cc_5_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado" IsOrderedIPRun="true">
+		<Parent Id="base_axi_interconnect_imp_auto_cc_4_synth_1"/>
+	</Run>
+	<Run Id="base_axi_interconnect_imp_auto_ds_0_synth_1" LaunchDir="/scratch/base/base.runs/base_axi_interconnect_imp_auto_ds_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="base_axi_interconnect_imp_auto_ds_1_synth_1" LaunchDir="/scratch/base/base.runs/base_axi_interconnect_imp_auto_ds_1_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado" IsOrderedIPRun="true">
+		<Parent Id="base_axi_interconnect_imp_auto_ds_0_synth_1"/>
+	</Run>
+	<Run Id="base_axi_interconnect_imp_auto_ds_2_synth_1" LaunchDir="/scratch/base/base.runs/base_axi_interconnect_imp_auto_ds_2_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="base_axi_interconnect_imp_auto_ds_3_synth_1" LaunchDir="/scratch/base/base.runs/base_axi_interconnect_imp_auto_ds_3_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado" IsOrderedIPRun="true">
+		<Parent Id="base_axi_interconnect_imp_auto_ds_2_synth_1"/>
+	</Run>
+	<Run Id="base_axi_interconnect_imp_auto_ds_4_synth_1" LaunchDir="/scratch/base/base.runs/base_axi_interconnect_imp_auto_ds_4_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado" IsOrderedIPRun="true">
+		<Parent Id="base_axi_interconnect_imp_auto_ds_2_synth_1"/>
+	</Run>
+	<Run Id="base_axi_interconnect_imp_auto_ds_5_synth_1" LaunchDir="/scratch/base/base.runs/base_axi_interconnect_imp_auto_ds_5_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="base_axi_interconnect_imp_auto_ds_6_synth_1" LaunchDir="/scratch/base/base.runs/base_axi_interconnect_imp_auto_ds_6_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado" IsOrderedIPRun="true">
+		<Parent Id="base_axi_interconnect_imp_auto_ds_5_synth_1"/>
+	</Run>
+	<Run Id="base_axi_interconnect_imp_auto_ds_7_synth_1" LaunchDir="/scratch/base/base.runs/base_axi_interconnect_imp_auto_ds_7_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado" IsOrderedIPRun="true">
+		<Parent Id="base_axi_interconnect_imp_auto_ds_0_synth_1"/>
+	</Run>
+	<Run Id="base_axi_interconnect_imp_auto_ds_8_synth_1" LaunchDir="/scratch/base/base.runs/base_axi_interconnect_imp_auto_ds_8_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado" IsOrderedIPRun="true">
+		<Parent Id="base_axi_interconnect_imp_auto_ds_0_synth_1"/>
+	</Run>
+	<Run Id="base_axi_interconnect_imp_auto_ds_9_synth_1" LaunchDir="/scratch/base/base.runs/base_axi_interconnect_imp_auto_ds_9_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado" IsOrderedIPRun="true">
+		<Parent Id="base_axi_interconnect_imp_auto_ds_0_synth_1"/>
+	</Run>
+	<Run Id="base_axi_interconnect_imp_auto_pc_0_synth_1" LaunchDir="/scratch/base/base.runs/base_axi_interconnect_imp_auto_pc_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="base_axi_interconnect_imp_auto_pc_1_synth_1" LaunchDir="/scratch/base/base.runs/base_axi_interconnect_imp_auto_pc_1_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado" IsOrderedIPRun="true">
+		<Parent Id="base_axi_interconnect_imp_auto_pc_0_synth_1"/>
+	</Run>
+	<Run Id="base_axi_interconnect_imp_auto_pc_2_synth_1" LaunchDir="/scratch/base/base.runs/base_axi_interconnect_imp_auto_pc_2_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="base_axi_interconnect_imp_auto_pc_3_synth_1" LaunchDir="/scratch/base/base.runs/base_axi_interconnect_imp_auto_pc_3_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado" IsOrderedIPRun="true">
+		<Parent Id="base_axi_interconnect_imp_auto_pc_2_synth_1"/>
+	</Run>
+	<Run Id="base_axi_interconnect_imp_auto_pc_4_synth_1" LaunchDir="/scratch/base/base.runs/base_axi_interconnect_imp_auto_pc_4_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado" IsOrderedIPRun="true">
+		<Parent Id="base_axi_interconnect_imp_auto_pc_2_synth_1"/>
+	</Run>
+	<Run Id="base_axi_interconnect_imp_auto_pc_5_synth_1" LaunchDir="/scratch/base/base.runs/base_axi_interconnect_imp_auto_pc_5_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado" IsOrderedIPRun="true">
+		<Parent Id="base_axi_interconnect_imp_auto_pc_0_synth_1"/>
+	</Run>
+	<Run Id="base_axi_interconnect_imp_auto_pc_6_synth_1" LaunchDir="/scratch/base/base.runs/base_axi_interconnect_imp_auto_pc_6_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado" IsOrderedIPRun="true">
+		<Parent Id="base_axi_interconnect_imp_auto_pc_0_synth_1"/>
+	</Run>
+	<Run Id="base_axi_interconnect_imp_auto_pc_7_synth_1" LaunchDir="/scratch/base/base.runs/base_axi_interconnect_imp_auto_pc_7_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado" IsOrderedIPRun="true">
+		<Parent Id="base_axi_interconnect_imp_auto_pc_0_synth_1"/>
+	</Run>
+	<Run Id="base_axi_interconnect_imp_tier2_xbar_0_0_synth_1" LaunchDir="/scratch/base/base.runs/base_axi_interconnect_imp_tier2_xbar_0_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="base_axi_interconnect_imp_tier2_xbar_1_0_synth_1" LaunchDir="/scratch/base/base.runs/base_axi_interconnect_imp_tier2_xbar_1_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="base_axi_interconnect_imp_tier2_xbar_2_0_synth_1" LaunchDir="/scratch/base/base.runs/base_axi_interconnect_imp_tier2_xbar_2_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="base_axi_interconnect_imp_xbar_0_synth_1" LaunchDir="/scratch/base/base.runs/base_axi_interconnect_imp_xbar_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="base_axi_vdma_0_synth_1" LaunchDir="/scratch/base/base.runs/base_axi_vdma_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="base_axis_interconnect_1_imp_auto_ss_slidr_0_synth_1" LaunchDir="/scratch/base/base.runs/base_axis_interconnect_1_imp_auto_ss_slidr_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="base_axis_interconnect_1_imp_auto_ss_u_0_synth_1" LaunchDir="/scratch/base/base.runs/base_axis_interconnect_1_imp_auto_ss_u_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="base_axis_interconnect_1_imp_auto_us_0_synth_1" LaunchDir="/scratch/base/base.runs/base_axis_interconnect_1_imp_auto_us_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="base_axis_interconnect_1_imp_xbar_0_synth_1" LaunchDir="/scratch/base/base.runs/base_axis_interconnect_1_imp_xbar_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="base_blk_mem_gen_0_0_synth_1" LaunchDir="/scratch/base/base.runs/base_blk_mem_gen_0_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="base_color_convert_0_synth_1" LaunchDir="/scratch/base/base.runs/base_color_convert_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="base_color_convert_1_synth_1" LaunchDir="/scratch/base/base.runs/base_color_convert_1_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado" IsOrderedIPRun="true">
+		<Parent Id="base_color_convert_0_synth_1"/>
+	</Run>
+	<Run Id="base_dff_en_reset_vector_0_0_synth_1" LaunchDir="/scratch/base/base.runs/base_dff_en_reset_vector_0_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="base_dff_en_reset_vector_0_1_synth_1" LaunchDir="/scratch/base/base.runs/base_dff_en_reset_vector_0_1_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado" IsOrderedIPRun="true">
+		<Parent Id="base_dff_en_reset_vector_0_0_synth_1"/>
+	</Run>
+	<Run Id="base_dlmb_v10_0_synth_1" LaunchDir="/scratch/base/base.runs/base_dlmb_v10_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="base_dlmb_v10_1_synth_1" LaunchDir="/scratch/base/base.runs/base_dlmb_v10_1_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado" IsOrderedIPRun="true">
+		<Parent Id="base_dlmb_v10_0_synth_1"/>
+	</Run>
+	<Run Id="base_dru_ibufds_gt_odiv2_0_synth_1" LaunchDir="/scratch/base/base.runs/base_dru_ibufds_gt_odiv2_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="base_fmch_axi_iic_0_synth_1" LaunchDir="/scratch/base/base.runs/base_fmch_axi_iic_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="base_frontend_0_synth_1" LaunchDir="/scratch/base/base.runs/base_frontend_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado">
+		<Parent Id="bd_20f1_v_vid_in_axi4s_0_synth_1"/>
+		<Parent Id="bd_20f1_inverter_1_0_synth_1"/>
+		<Parent Id="bd_20f1_v_hdmi_rx_0_synth_1"/>
+	</Run>
+	<Run Id="base_frontend_1_synth_1" LaunchDir="/scratch/base/base.runs/base_frontend_1_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado">
+		<Parent Id="bd_e030_v_axi4s_vid_out_0_synth_1"/>
+		<Parent Id="bd_e030_axi_crossbar_0_synth_1"/>
+		<Parent Id="bd_e030_util_vector_logic_0_0_synth_1"/>
+		<Parent Id="bd_e030_v_hdmi_tx_0_synth_1"/>
+		<Parent Id="bd_e030_v_tc_0_synth_1"/>
+	</Run>
+	<Run Id="base_gpio_0_synth_1" LaunchDir="/scratch/base/base.runs/base_gpio_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="base_gpio_1_synth_1" LaunchDir="/scratch/base/base.runs/base_gpio_1_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado" IsOrderedIPRun="true">
+		<Parent Id="base_gpio_0_synth_1"/>
+	</Run>
+	<Run Id="base_gpio_btns_0_synth_1" LaunchDir="/scratch/base/base.runs/base_gpio_btns_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="base_gpio_leds_0_synth_1" LaunchDir="/scratch/base/base.runs/base_gpio_leds_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="base_gpio_sws_0_synth_1" LaunchDir="/scratch/base/base.runs/base_gpio_sws_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="base_gt_refclk_buf_0_synth_1" LaunchDir="/scratch/base/base.runs/base_gt_refclk_buf_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="base_iic_0_synth_1" LaunchDir="/scratch/base/base.runs/base_iic_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="base_iic_1_synth_1" LaunchDir="/scratch/base/base.runs/base_iic_1_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado" IsOrderedIPRun="true">
+		<Parent Id="base_iic_0_synth_1"/>
+	</Run>
+	<Run Id="base_ilmb_v10_0_synth_1" LaunchDir="/scratch/base/base.runs/base_ilmb_v10_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado" IsOrderedIPRun="true">
+		<Parent Id="base_dlmb_v10_0_synth_1"/>
+	</Run>
+	<Run Id="base_ilmb_v10_1_synth_1" LaunchDir="/scratch/base/base.runs/base_ilmb_v10_1_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado" IsOrderedIPRun="true">
+		<Parent Id="base_dlmb_v10_0_synth_1"/>
+	</Run>
+	<Run Id="base_intc_0_synth_1" LaunchDir="/scratch/base/base.runs/base_intc_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="base_intc_1_synth_1" LaunchDir="/scratch/base/base.runs/base_intc_1_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado" IsOrderedIPRun="true">
+		<Parent Id="base_intc_0_synth_1"/>
+	</Run>
+	<Run Id="base_intr_0_synth_1" LaunchDir="/scratch/base/base.runs/base_intr_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="base_intr_1_synth_1" LaunchDir="/scratch/base/base.runs/base_intr_1_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado" IsOrderedIPRun="true">
+		<Parent Id="base_intr_0_synth_1"/>
+	</Run>
+	<Run Id="base_io_switch_0_synth_1" LaunchDir="/scratch/base/base.runs/base_io_switch_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="base_io_switch_1_synth_1" LaunchDir="/scratch/base/base.runs/base_io_switch_1_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado" IsOrderedIPRun="true">
+		<Parent Id="base_io_switch_0_synth_1"/>
+	</Run>
+	<Run Id="base_lmb_bram_0_synth_1" LaunchDir="/scratch/base/base.runs/base_lmb_bram_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="base_lmb_bram_1_synth_1" LaunchDir="/scratch/base/base.runs/base_lmb_bram_1_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="base_lmb_bram_if_cntlr_0_synth_1" LaunchDir="/scratch/base/base.runs/base_lmb_bram_if_cntlr_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="base_lmb_bram_if_cntlr_1_synth_1" LaunchDir="/scratch/base/base.runs/base_lmb_bram_if_cntlr_1_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado" IsOrderedIPRun="true">
+		<Parent Id="base_lmb_bram_if_cntlr_0_synth_1"/>
+	</Run>
+	<Run Id="base_mb_0_synth_1" LaunchDir="/scratch/base/base.runs/base_mb_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="base_mb_1_synth_1" LaunchDir="/scratch/base/base.runs/base_mb_1_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado" IsOrderedIPRun="true">
+		<Parent Id="base_mb_0_synth_1"/>
+	</Run>
+	<Run Id="base_mb_bram_ctrl_0_synth_1" LaunchDir="/scratch/base/base.runs/base_mb_bram_ctrl_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="base_mb_bram_ctrl_1_synth_1" LaunchDir="/scratch/base/base.runs/base_mb_bram_ctrl_1_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado" IsOrderedIPRun="true">
+		<Parent Id="base_mb_bram_ctrl_0_synth_1"/>
+	</Run>
+	<Run Id="base_mdm_0_synth_1" LaunchDir="/scratch/base/base.runs/base_mdm_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="base_microblaze_0_axi_periph_imp_m00_regslice_14_synth_1" LaunchDir="/scratch/base/base.runs/base_microblaze_0_axi_periph_imp_m00_regslice_14_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="base_microblaze_0_axi_periph_imp_m00_regslice_15_synth_1" LaunchDir="/scratch/base/base.runs/base_microblaze_0_axi_periph_imp_m00_regslice_15_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado" IsOrderedIPRun="true">
+		<Parent Id="base_microblaze_0_axi_periph_imp_m00_regslice_14_synth_1"/>
+	</Run>
+	<Run Id="base_microblaze_0_axi_periph_imp_m01_regslice_14_synth_1" LaunchDir="/scratch/base/base.runs/base_microblaze_0_axi_periph_imp_m01_regslice_14_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="base_microblaze_0_axi_periph_imp_m01_regslice_15_synth_1" LaunchDir="/scratch/base/base.runs/base_microblaze_0_axi_periph_imp_m01_regslice_15_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado" IsOrderedIPRun="true">
+		<Parent Id="base_microblaze_0_axi_periph_imp_m01_regslice_14_synth_1"/>
+	</Run>
+	<Run Id="base_microblaze_0_axi_periph_imp_m02_regslice_14_synth_1" LaunchDir="/scratch/base/base.runs/base_microblaze_0_axi_periph_imp_m02_regslice_14_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="base_microblaze_0_axi_periph_imp_m02_regslice_15_synth_1" LaunchDir="/scratch/base/base.runs/base_microblaze_0_axi_periph_imp_m02_regslice_15_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado" IsOrderedIPRun="true">
+		<Parent Id="base_microblaze_0_axi_periph_imp_m02_regslice_14_synth_1"/>
+	</Run>
+	<Run Id="base_microblaze_0_axi_periph_imp_m03_regslice_14_synth_1" LaunchDir="/scratch/base/base.runs/base_microblaze_0_axi_periph_imp_m03_regslice_14_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado" IsOrderedIPRun="true">
+		<Parent Id="base_microblaze_0_axi_periph_imp_m01_regslice_14_synth_1"/>
+	</Run>
+	<Run Id="base_microblaze_0_axi_periph_imp_m03_regslice_15_synth_1" LaunchDir="/scratch/base/base.runs/base_microblaze_0_axi_periph_imp_m03_regslice_15_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado" IsOrderedIPRun="true">
+		<Parent Id="base_microblaze_0_axi_periph_imp_m01_regslice_14_synth_1"/>
+	</Run>
+	<Run Id="base_microblaze_0_axi_periph_imp_m04_regslice_14_synth_1" LaunchDir="/scratch/base/base.runs/base_microblaze_0_axi_periph_imp_m04_regslice_14_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="base_microblaze_0_axi_periph_imp_m04_regslice_15_synth_1" LaunchDir="/scratch/base/base.runs/base_microblaze_0_axi_periph_imp_m04_regslice_15_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado" IsOrderedIPRun="true">
+		<Parent Id="base_microblaze_0_axi_periph_imp_m04_regslice_14_synth_1"/>
+	</Run>
+	<Run Id="base_microblaze_0_axi_periph_imp_m05_regslice_14_synth_1" LaunchDir="/scratch/base/base.runs/base_microblaze_0_axi_periph_imp_m05_regslice_14_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado" IsOrderedIPRun="true">
+		<Parent Id="base_microblaze_0_axi_periph_imp_m01_regslice_14_synth_1"/>
+	</Run>
+	<Run Id="base_microblaze_0_axi_periph_imp_m05_regslice_15_synth_1" LaunchDir="/scratch/base/base.runs/base_microblaze_0_axi_periph_imp_m05_regslice_15_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado" IsOrderedIPRun="true">
+		<Parent Id="base_microblaze_0_axi_periph_imp_m01_regslice_14_synth_1"/>
+	</Run>
+	<Run Id="base_microblaze_0_axi_periph_imp_m06_regslice_14_synth_1" LaunchDir="/scratch/base/base.runs/base_microblaze_0_axi_periph_imp_m06_regslice_14_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado" IsOrderedIPRun="true">
+		<Parent Id="base_microblaze_0_axi_periph_imp_m01_regslice_14_synth_1"/>
+	</Run>
+	<Run Id="base_microblaze_0_axi_periph_imp_m06_regslice_15_synth_1" LaunchDir="/scratch/base/base.runs/base_microblaze_0_axi_periph_imp_m06_regslice_15_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado" IsOrderedIPRun="true">
+		<Parent Id="base_microblaze_0_axi_periph_imp_m01_regslice_14_synth_1"/>
+	</Run>
+	<Run Id="base_microblaze_0_axi_periph_imp_m07_regslice_14_synth_1" LaunchDir="/scratch/base/base.runs/base_microblaze_0_axi_periph_imp_m07_regslice_14_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="base_microblaze_0_axi_periph_imp_m07_regslice_15_synth_1" LaunchDir="/scratch/base/base.runs/base_microblaze_0_axi_periph_imp_m07_regslice_15_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado" IsOrderedIPRun="true">
+		<Parent Id="base_microblaze_0_axi_periph_imp_m07_regslice_14_synth_1"/>
+	</Run>
+	<Run Id="base_microblaze_0_axi_periph_imp_s00_regslice_14_synth_1" LaunchDir="/scratch/base/base.runs/base_microblaze_0_axi_periph_imp_s00_regslice_14_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado" IsOrderedIPRun="true">
+		<Parent Id="base_microblaze_0_axi_periph_imp_m07_regslice_14_synth_1"/>
+	</Run>
+	<Run Id="base_microblaze_0_axi_periph_imp_s00_regslice_15_synth_1" LaunchDir="/scratch/base/base.runs/base_microblaze_0_axi_periph_imp_s00_regslice_15_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado" IsOrderedIPRun="true">
+		<Parent Id="base_microblaze_0_axi_periph_imp_m07_regslice_14_synth_1"/>
+	</Run>
+	<Run Id="base_microblaze_0_axi_periph_imp_xbar_0_synth_1" LaunchDir="/scratch/base/base.runs/base_microblaze_0_axi_periph_imp_xbar_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="base_microblaze_0_axi_periph_imp_xbar_1_synth_1" LaunchDir="/scratch/base/base.runs/base_microblaze_0_axi_periph_imp_xbar_1_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado" IsOrderedIPRun="true">
+		<Parent Id="base_microblaze_0_axi_periph_imp_xbar_0_synth_1"/>
+	</Run>
+	<Run Id="base_pixel_pack_0_synth_1" LaunchDir="/scratch/base/base.runs/base_pixel_pack_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="base_pixel_reorder_0_synth_1" LaunchDir="/scratch/base/base.runs/base_pixel_reorder_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="base_pixel_reorder_1_synth_1" LaunchDir="/scratch/base/base.runs/base_pixel_reorder_1_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="base_pixel_unpack_0_synth_1" LaunchDir="/scratch/base/base.runs/base_pixel_unpack_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="base_pmod0_buf_0_synth_1" LaunchDir="/scratch/base/base.runs/base_pmod0_buf_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="base_pmod1_buf_0_synth_1" LaunchDir="/scratch/base/base.runs/base_pmod1_buf_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado" IsOrderedIPRun="true">
+		<Parent Id="base_pmod0_buf_0_synth_1"/>
+	</Run>
+	<Run Id="base_proc_sys_reset_0_0_synth_1" LaunchDir="/scratch/base/base.runs/base_proc_sys_reset_0_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="base_proc_sys_reset_1_0_synth_1" LaunchDir="/scratch/base/base.runs/base_proc_sys_reset_1_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="base_proc_sys_reset_2_0_synth_1" LaunchDir="/scratch/base/base.runs/base_proc_sys_reset_2_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="base_proc_sys_reset_3_0_synth_1" LaunchDir="/scratch/base/base.runs/base_proc_sys_reset_3_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="base_ps_e_0_0_synth_1" LaunchDir="/scratch/base/base.runs/base_ps_e_0_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="base_reset_control_0_synth_1" LaunchDir="/scratch/base/base.runs/base_reset_control_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="base_rst_clk_wiz_1_100M_0_synth_1" LaunchDir="/scratch/base/base.runs/base_rst_clk_wiz_1_100M_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="base_rst_clk_wiz_1_100M_1_synth_1" LaunchDir="/scratch/base/base.runs/base_rst_clk_wiz_1_100M_1_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado" IsOrderedIPRun="true">
+		<Parent Id="base_rst_clk_wiz_1_100M_0_synth_1"/>
+	</Run>
+	<Run Id="base_rx_video_axis_reg_slice_0_synth_1" LaunchDir="/scratch/base/base.runs/base_rx_video_axis_reg_slice_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="base_shutdown_HP0_FPD_0_synth_1" LaunchDir="/scratch/base/base.runs/base_shutdown_HP0_FPD_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="base_shutdown_HP2_FPD_0_synth_1" LaunchDir="/scratch/base/base.runs/base_shutdown_HP2_FPD_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado" IsOrderedIPRun="true">
+		<Parent Id="base_shutdown_HP0_FPD_0_synth_1"/>
+	</Run>
+	<Run Id="base_shutdown_LPD_0_synth_1" LaunchDir="/scratch/base/base.runs/base_shutdown_LPD_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="base_slave_bram_connection_0_2_synth_1" LaunchDir="/scratch/base/base.runs/base_slave_bram_connection_0_2_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="base_spi_0_synth_1" LaunchDir="/scratch/base/base.runs/base_spi_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="base_spi_1_synth_1" LaunchDir="/scratch/base/base.runs/base_spi_1_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado" IsOrderedIPRun="true">
+		<Parent Id="base_spi_0_synth_1"/>
+	</Run>
+	<Run Id="base_timer_0_synth_1" LaunchDir="/scratch/base/base.runs/base_timer_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="base_timer_1_synth_1" LaunchDir="/scratch/base/base.runs/base_timer_1_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado" IsOrderedIPRun="true">
+		<Parent Id="base_timer_0_synth_1"/>
+	</Run>
+	<Run Id="base_tx_video_axis_reg_slice_0_synth_1" LaunchDir="/scratch/base/base.runs/base_tx_video_axis_reg_slice_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="base_vid_phy_controller_0_synth_1" LaunchDir="/scratch/base/base.runs/base_vid_phy_controller_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Parameters>
+		<Parameter Name="runs.monitorLSFJobs" Val="true" Type="bool"/>
+		<Parameter Name="runs.enableClusterConf" Val="true" Type="bool"/>
+		<Parameter Name="general.ignorePathLengthChecks" Val="true" Type="bool"/>
+		<Parameter Name="general.shortenLongPath" Val="true" Type="bool"/>
+	</Parameters>
+	<ProductInfo Name="vivado"/>
+</Runs>
+

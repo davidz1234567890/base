@@ -1,110 +1,111 @@
 {
    "ActiveEmotionalView":"Default View",
-   "Default View_ScaleFactor":"0.724684",
-   "Default View_TopLeft":"368,666",
+   "Default View_ScaleFactor":"1.10399",
+   "Default View_TopLeft":"821,822",
    "ExpandedHierarchyInLayout":"",
    "guistr":"# # String gsaved with Nlview 7.8.0 2024-04-26 e1825d835c VDI=44 GEI=38 GUI=JA:21.0 TLS
 #  -string -flagsOSRD
-preplace port DRU_CLK_IN -pg 1 -lvl 0 -x 0 -y 20 -defaultsOSRD
-preplace port M_AXI_MM2S -pg 1 -lvl 6 -x 1940 -y 600 -defaultsOSRD
-preplace port M_AXI_S2MM -pg 1 -lvl 6 -x 1940 -y 620 -defaultsOSRD
-preplace port RX_DDC_OUT -pg 1 -lvl 6 -x 1940 -y 790 -defaultsOSRD
-preplace port S_AXI_CPU_IN -pg 1 -lvl 0 -x 0 -y 760 -defaultsOSRD
-preplace port S_AXI_CPU_IN1 -pg 1 -lvl 0 -x 0 -y 120 -defaultsOSRD
-preplace port S_AXI_LITE -pg 1 -lvl 0 -x 0 -y 590 -defaultsOSRD
-preplace port TX_DDC_OUT -pg 1 -lvl 6 -x 1940 -y 510 -defaultsOSRD
-preplace port s_axi_control -pg 1 -lvl 0 -x 0 -y 140 -defaultsOSRD
-preplace port s_axi_control1 -pg 1 -lvl 0 -x 0 -y 780 -defaultsOSRD
-preplace port s_axi_control2 -pg 1 -lvl 0 -x 0 -y 800 -defaultsOSRD
-preplace port s_axi_control3 -pg 1 -lvl 0 -x 0 -y 160 -defaultsOSRD
-preplace port vid_phy_axi4lite -pg 1 -lvl 0 -x 0 -y 450 -defaultsOSRD
-preplace port port-id_HDMI_RX_CLK_N_IN -pg 1 -lvl 0 -x 0 -y 40 -defaultsOSRD
-preplace port port-id_HDMI_RX_CLK_P_IN -pg 1 -lvl 0 -x 0 -y 60 -defaultsOSRD
-preplace port port-id_HDMI_TX_CLK_N_OUT -pg 1 -lvl 6 -x 1940 -y 260 -defaultsOSRD
-preplace port port-id_HDMI_TX_CLK_P_OUT -pg 1 -lvl 6 -x 1940 -y 280 -defaultsOSRD
-preplace port port-id_IDT_8T49N241_LOL_IN -pg 1 -lvl 0 -x 0 -y 510 -defaultsOSRD
-preplace port port-id_RX_DET_IN -pg 1 -lvl 0 -x 0 -y 820 -defaultsOSRD
-preplace port port-id_RX_HPD_OUT -pg 1 -lvl 6 -x 1940 -y 830 -defaultsOSRD
-preplace port port-id_RX_REFCLK_N_OUT -pg 1 -lvl 6 -x 1940 -y 340 -defaultsOSRD
-preplace port port-id_RX_REFCLK_P_OUT -pg 1 -lvl 6 -x 1940 -y 360 -defaultsOSRD
-preplace port port-id_TX_EN_OUT -pg 1 -lvl 0 -x 0 -y 530 -defaultsOSRD
-preplace port port-id_TX_HPD_IN -pg 1 -lvl 0 -x 0 -y 200 -defaultsOSRD
-preplace port port-id_TX_REFCLK_N_IN -pg 1 -lvl 0 -x 0 -y 550 -defaultsOSRD
-preplace port port-id_TX_REFCLK_P_IN -pg 1 -lvl 0 -x 0 -y 570 -defaultsOSRD
-preplace port port-id_aclk -pg 1 -lvl 0 -x 0 -y 220 -defaultsOSRD
-preplace port port-id_aresetn -pg 1 -lvl 0 -x 0 -y 340 -defaultsOSRD
-preplace port port-id_irq -pg 1 -lvl 6 -x 1940 -y 870 -defaultsOSRD
-preplace port port-id_irq1 -pg 1 -lvl 6 -x 1940 -y 530 -defaultsOSRD
-preplace port port-id_irq2 -pg 1 -lvl 6 -x 1940 -y 380 -defaultsOSRD
-preplace port port-id_mm2s_introut -pg 1 -lvl 6 -x 1940 -y 700 -defaultsOSRD
-preplace port port-id_s2mm_introut -pg 1 -lvl 6 -x 1940 -y 720 -defaultsOSRD
-preplace port port-id_s_axi_cpu_aclk -pg 1 -lvl 0 -x 0 -y 360 -defaultsOSRD
-preplace port port-id_s_axi_cpu_aresetn -pg 1 -lvl 0 -x 0 -y 380 -defaultsOSRD
-preplace portBus HDMI_RX_DAT_N_IN -pg 1 -lvl 0 -x 0 -y 470 -defaultsOSRD
-preplace portBus HDMI_RX_DAT_P_IN -pg 1 -lvl 0 -x 0 -y 490 -defaultsOSRD
-preplace portBus HDMI_TX_DAT_N_OUT -pg 1 -lvl 6 -x 1940 -y 300 -defaultsOSRD
-preplace portBus HDMI_TX_DAT_P_OUT -pg 1 -lvl 6 -x 1940 -y 320 -defaultsOSRD
-preplace inst axi_vdma -pg 1 -lvl 5 -x 1740 -y 660 -defaultsOSRD
+preplace port DRU_CLK_IN -pg 1 -lvl 0 -x -90 -y 20 -defaultsOSRD
+preplace port M_AXI_MM2S -pg 1 -lvl 6 -x 2000 -y 600 -defaultsOSRD
+preplace port M_AXI_S2MM -pg 1 -lvl 6 -x 2000 -y 620 -defaultsOSRD
+preplace port RX_DDC_OUT -pg 1 -lvl 6 -x 2000 -y 790 -defaultsOSRD
+preplace port S_AXI_CPU_IN -pg 1 -lvl 0 -x -90 -y 760 -defaultsOSRD
+preplace port S_AXI_CPU_IN1 -pg 1 -lvl 0 -x -90 -y 120 -defaultsOSRD
+preplace port S_AXI_LITE -pg 1 -lvl 0 -x -90 -y 590 -defaultsOSRD
+preplace port TX_DDC_OUT -pg 1 -lvl 6 -x 2000 -y 510 -defaultsOSRD
+preplace port s_axi_control -pg 1 -lvl 0 -x -90 -y 140 -defaultsOSRD
+preplace port s_axi_control1 -pg 1 -lvl 0 -x -90 -y 780 -defaultsOSRD
+preplace port s_axi_control2 -pg 1 -lvl 0 -x -90 -y 800 -defaultsOSRD
+preplace port s_axi_control3 -pg 1 -lvl 0 -x -90 -y 160 -defaultsOSRD
+preplace port vid_phy_axi4lite -pg 1 -lvl 0 -x -90 -y 450 -defaultsOSRD
+preplace port port-id_HDMI_RX_CLK_N_IN -pg 1 -lvl 0 -x -90 -y 40 -defaultsOSRD
+preplace port port-id_HDMI_RX_CLK_P_IN -pg 1 -lvl 0 -x -90 -y 60 -defaultsOSRD
+preplace port port-id_HDMI_TX_CLK_N_OUT -pg 1 -lvl 6 -x 2000 -y 260 -defaultsOSRD
+preplace port port-id_HDMI_TX_CLK_P_OUT -pg 1 -lvl 6 -x 2000 -y 280 -defaultsOSRD
+preplace port port-id_IDT_8T49N241_LOL_IN -pg 1 -lvl 0 -x -90 -y 510 -defaultsOSRD
+preplace port port-id_RX_DET_IN -pg 1 -lvl 0 -x -90 -y 820 -defaultsOSRD
+preplace port port-id_RX_HPD_OUT -pg 1 -lvl 6 -x 2000 -y 830 -defaultsOSRD
+preplace port port-id_RX_REFCLK_N_OUT -pg 1 -lvl 6 -x 2000 -y 340 -defaultsOSRD
+preplace port port-id_RX_REFCLK_P_OUT -pg 1 -lvl 6 -x 2000 -y 360 -defaultsOSRD
+preplace port port-id_TX_EN_OUT -pg 1 -lvl 0 -x -90 -y 530 -defaultsOSRD
+preplace port port-id_TX_HPD_IN -pg 1 -lvl 0 -x -90 -y 200 -defaultsOSRD
+preplace port port-id_TX_REFCLK_N_IN -pg 1 -lvl 0 -x -90 -y 550 -defaultsOSRD
+preplace port port-id_TX_REFCLK_P_IN -pg 1 -lvl 0 -x -90 -y 570 -defaultsOSRD
+preplace port port-id_aclk -pg 1 -lvl 0 -x -90 -y 220 -defaultsOSRD
+preplace port port-id_aresetn -pg 1 -lvl 0 -x -90 -y 340 -defaultsOSRD
+preplace port port-id_irq -pg 1 -lvl 6 -x 2000 -y 870 -defaultsOSRD
+preplace port port-id_irq1 -pg 1 -lvl 6 -x 2000 -y 530 -defaultsOSRD
+preplace port port-id_irq2 -pg 1 -lvl 6 -x 2000 -y 380 -defaultsOSRD
+preplace port port-id_mm2s_introut -pg 1 -lvl 6 -x 2000 -y 700 -defaultsOSRD
+preplace port port-id_s2mm_introut -pg 1 -lvl 6 -x 2000 -y 720 -defaultsOSRD
+preplace port port-id_s_axi_cpu_aclk -pg 1 -lvl 0 -x -90 -y 360 -defaultsOSRD
+preplace port port-id_s_axi_cpu_aresetn -pg 1 -lvl 0 -x -90 -y 380 -defaultsOSRD
+preplace portBus HDMI_RX_DAT_N_IN -pg 1 -lvl 0 -x -90 -y 470 -defaultsOSRD
+preplace portBus HDMI_RX_DAT_P_IN -pg 1 -lvl 0 -x -90 -y 490 -defaultsOSRD
+preplace portBus HDMI_TX_DAT_N_OUT -pg 1 -lvl 6 -x 2000 -y 300 -defaultsOSRD
+preplace portBus HDMI_TX_DAT_P_OUT -pg 1 -lvl 6 -x 2000 -y 320 -defaultsOSRD
+preplace inst axi_vdma -pg 1 -lvl 5 -x 1800 -y 660 -defaultsOSRD
 preplace inst const_gnd -pg 1 -lvl 1 -x 100 -y 280 -defaultsOSRD
-preplace inst hdmi_in -pg 1 -lvl 4 -x 1380 -y 830 -defaultsOSRD
-preplace inst hdmi_out -pg 1 -lvl 2 -x 470 -y 250 -defaultsOSRD
-preplace inst phy -pg 1 -lvl 3 -x 920 -y 310 -defaultsOSRD
+preplace inst hdmi_in -pg 1 -lvl 4 -x 1440 -y 830 -defaultsOSRD
+preplace inst hdmi_out -pg 1 -lvl 2 -x 530 -y 250 -defaultsOSRD
+preplace inst phy -pg 1 -lvl 3 -x 980 -y 310 -defaultsOSRD
+preplace inst axis_interconnect_0 -pg 1 -lvl 1 -x 100 -y 740 -defaultsOSRD
+preplace inst axi_interconnect_0 -pg 1 -lvl 5 -x 1800 -y 50 -defaultsOSRD
 preplace netloc axi_vdma_0_mm2s_introut 1 5 1 NJ 700
 preplace netloc axi_vdma_0_s2mm_introut 1 5 1 NJ 720
-preplace netloc const_gnd_dout 1 1 3 250 870 NJ 870 1110
-preplace netloc net_bdry_in_HDMI_RX_CLK_N_IN 1 0 3 NJ 40 180J 30 720J
-preplace netloc net_bdry_in_HDMI_RX_CLK_P_IN 1 0 3 NJ 60 290J 40 710J
-preplace netloc net_bdry_in_HDMI_RX_DAT_N_IN 1 0 3 NJ 470 180J 460 650J
-preplace netloc net_bdry_in_HDMI_RX_DAT_P_IN 1 0 3 NJ 490 200J 470 680J
-preplace netloc net_bdry_in_IDT_8T49N241_LOL_IN 1 0 3 NJ 510 260J 480 700J
-preplace netloc net_bdry_in_RX_DET_IN 1 0 4 NJ 820 NJ 820 NJ 820 NJ
+preplace netloc const_gnd_dout 1 1 3 320 870 NJ 870 1170
+preplace netloc net_bdry_in_HDMI_RX_CLK_N_IN 1 0 3 NJ 40 240J 30 780J
+preplace netloc net_bdry_in_HDMI_RX_CLK_P_IN 1 0 3 NJ 60 350J 40 770J
+preplace netloc net_bdry_in_HDMI_RX_DAT_N_IN 1 0 3 NJ 470 240J 460 710J
+preplace netloc net_bdry_in_HDMI_RX_DAT_P_IN 1 0 3 NJ 490 250J 470 740J
+preplace netloc net_bdry_in_IDT_8T49N241_LOL_IN 1 0 3 NJ 510 260J 480 760J
+preplace netloc net_bdry_in_RX_DET_IN 1 0 4 -70J 940 370J 820 NJ 820 NJ
 preplace netloc net_bdry_in_TX_HPD_IN 1 0 2 NJ 200 NJ
-preplace netloc net_bdry_in_TX_REFCLK_N_IN 1 0 3 NJ 550 270J 500 720J
-preplace netloc net_bdry_in_TX_REFCLK_P_IN 1 0 3 NJ 570 280J 510 640J
+preplace netloc net_bdry_in_TX_REFCLK_N_IN 1 0 3 NJ 550 330J 500 780J
+preplace netloc net_bdry_in_TX_REFCLK_P_IN 1 0 3 -70J 560 340J 510 700J
 preplace netloc net_v_hdmi_rx_ss_hpd 1 4 2 NJ 830 NJ
 preplace netloc net_v_hdmi_rx_ss_irq 1 4 2 NJ 870 NJ
-preplace netloc net_v_hdmi_tx_ss_irq 1 2 4 670J 520 NJ 520 NJ 520 1920J
-preplace netloc net_vcc_const_dout 1 0 3 NJ 530 220J 490 710J
+preplace netloc net_v_hdmi_tx_ss_irq 1 2 4 730J 520 NJ 520 NJ 520 1980J
+preplace netloc net_vcc_const_dout 1 0 3 NJ 530 270J 490 770J
 preplace netloc net_vid_phy_controller_irq 1 3 3 NJ 380 NJ 380 NJ
 preplace netloc net_vid_phy_controller_phy_txn_out 1 3 3 NJ 300 NJ 300 NJ
 preplace netloc net_vid_phy_controller_phy_txp_out 1 3 3 NJ 320 NJ 320 NJ
 preplace netloc net_vid_phy_controller_rx_tmds_clk_n 1 3 3 NJ 340 NJ 340 NJ
 preplace netloc net_vid_phy_controller_rx_tmds_clk_p 1 3 3 NJ 360 NJ 360 NJ
-preplace netloc net_vid_phy_controller_rx_video_clk 1 3 1 1130 400n
-preplace netloc net_vid_phy_controller_rxoutclk 1 3 1 1160 440n
+preplace netloc net_vid_phy_controller_rx_video_clk 1 3 1 1190 400n
+preplace netloc net_vid_phy_controller_rxoutclk 1 3 1 1220 440n
 preplace netloc net_vid_phy_controller_tx_tmds_clk_n 1 3 3 NJ 260 NJ 260 NJ
 preplace netloc net_vid_phy_controller_tx_tmds_clk_p 1 3 3 NJ 280 NJ 280 NJ
-preplace netloc net_vid_phy_controller_tx_video_clk 1 1 3 310 540 NJ 540 1120
-preplace netloc net_vid_phy_controller_txoutclk 1 1 3 300 550 NJ 550 1110
-preplace netloc net_zynq_us_ss_0_clk_out2 1 0 5 NJ 220 190 830 NJ 830 1210 610 1550
-preplace netloc net_zynq_us_ss_0_dcm_locked 1 0 4 NJ 340 210 840 NJ 840 1150J
-preplace netloc net_zynq_us_ss_0_peripheral_aresetn 1 0 5 NJ 380 240 530 730 860 1140 620 1540J
-preplace netloc net_zynq_us_ss_0_s_axi_aclk 1 0 5 NJ 360 230 520 660 850 1180 600 1570J
+preplace netloc net_vid_phy_controller_tx_video_clk 1 1 3 370 540 NJ 540 1180
+preplace netloc net_vid_phy_controller_txoutclk 1 1 3 360 550 NJ 550 1170
+preplace netloc net_zynq_us_ss_0_clk_out2 1 0 5 NJ 220 280 830 NJ 830 1270 610 1620
+preplace netloc net_zynq_us_ss_0_dcm_locked 1 0 4 NJ 340 290 840 NJ 840 1210J
+preplace netloc net_zynq_us_ss_0_peripheral_aresetn 1 0 5 NJ 380 310 530 790 860 1200 620 1600J
+preplace netloc net_zynq_us_ss_0_s_axi_aclk 1 0 5 NJ 360 300 520 720 850 1240 600 1630J
 preplace netloc axi_interconnect_M07_AXI 1 0 2 NJ 140 NJ
-preplace netloc axi_interconnect_M08_AXI 1 0 4 NJ 780 NJ 780 NJ 780 NJ
-preplace netloc axi_interconnect_M09_AXI 1 0 4 NJ 800 NJ 800 NJ 800 NJ
+preplace netloc axi_interconnect_M08_AXI 1 0 4 -50J 920 350J 780 NJ 780 NJ
+preplace netloc axi_interconnect_M09_AXI 1 0 4 -60J 930 360J 800 NJ 800 NJ
 preplace netloc axi_interconnect_M10_AXI 1 0 2 NJ 160 NJ
-preplace netloc axi_vdma_0_M_AXIS_MM2S 1 1 5 290 560 NJ 560 NJ 560 1570J 530 1910
+preplace netloc axi_vdma_0_M_AXIS_MM2S 1 1 5 350 560 NJ 560 NJ 560 1620J 530 1970
 preplace netloc axi_vdma_0_M_AXI_MM2S 1 5 1 NJ 600
 preplace netloc axi_vdma_0_M_AXI_S2MM 1 5 1 NJ 620
-preplace netloc intf_net_bdry_in_DRU_CLK_IN 1 0 3 NJ 20 NJ 20 730J
+preplace netloc intf_net_bdry_in_DRU_CLK_IN 1 0 3 NJ 20 NJ 20 790J
 preplace netloc intf_net_v_hdmi_rx_ss_DDC_OUT 1 4 2 NJ 790 NJ
-preplace netloc intf_net_v_hdmi_tx_ss_DDC_OUT 1 2 4 690J 510 NJ 510 NJ 510 NJ
+preplace netloc intf_net_v_hdmi_tx_ss_DDC_OUT 1 2 4 750J 510 NJ 510 NJ 510 NJ
 preplace netloc intf_net_v_hdmi_tx_ss_LINK_DATA0_OUT 1 2 1 N 210
 preplace netloc intf_net_v_hdmi_tx_ss_LINK_DATA1_OUT 1 2 1 N 230
 preplace netloc intf_net_v_hdmi_tx_ss_LINK_DATA2_OUT 1 2 1 N 250
-preplace netloc intf_net_vid_phy_controller_vid_phy_rx_axi4s_ch0 1 3 1 1220 160n
-preplace netloc intf_net_vid_phy_controller_vid_phy_rx_axi4s_ch1 1 3 1 1200 180n
-preplace netloc intf_net_vid_phy_controller_vid_phy_rx_axi4s_ch2 1 3 1 1190 200n
-preplace netloc intf_net_vid_phy_controller_vid_phy_status_sb_rx 1 3 1 1170 220n
-preplace netloc intf_net_vid_phy_controller_vid_phy_status_sb_tx 1 1 3 310 10 NJ 10 1110
-preplace netloc intf_net_zynq_us_ss_0_M00_AXI 1 0 3 NJ 450 NJ 450 630J
-preplace netloc intf_net_zynq_us_ss_0_M01_AXI 1 0 4 NJ 760 NJ 760 NJ 760 NJ
+preplace netloc intf_net_vid_phy_controller_vid_phy_rx_axi4s_ch0 1 3 1 1280 160n
+preplace netloc intf_net_vid_phy_controller_vid_phy_rx_axi4s_ch1 1 3 1 1260 180n
+preplace netloc intf_net_vid_phy_controller_vid_phy_rx_axi4s_ch2 1 3 1 1250 200n
+preplace netloc intf_net_vid_phy_controller_vid_phy_status_sb_rx 1 3 1 1230 220n
+preplace netloc intf_net_vid_phy_controller_vid_phy_status_sb_tx 1 1 3 370 10 NJ 10 1170
+preplace netloc intf_net_zynq_us_ss_0_M00_AXI 1 0 3 NJ 450 NJ 450 690J
+preplace netloc intf_net_zynq_us_ss_0_M01_AXI 1 0 4 -40J 910 340J 760 NJ 760 NJ
 preplace netloc intf_net_zynq_us_ss_0_M02_AXI 1 0 2 NJ 120 NJ
-preplace netloc pixel_pack_0_stream_out_64 1 4 1 1560 610n
-preplace netloc zynq_us_ss_0_M03_AXI 1 0 5 NJ 590 NJ 590 NJ 590 NJ 590 NJ
-levelinfo -pg 1 0 100 470 920 1380 1740 1940
-pagesize -pg 1 -db -bbox -sgen -200 0 2150 1030
+preplace netloc zynq_us_ss_0_M03_AXI 1 0 5 -40J 570 240J 590 NJ 590 NJ 590 NJ
+levelinfo -pg 1 -90 100 530 980 1440 1800 2000
+pagesize -pg 1 -db -bbox -sgen -290 -90 2210 1030
 "
 }
 0

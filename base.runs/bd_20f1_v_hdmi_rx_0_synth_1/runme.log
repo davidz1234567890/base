@@ -1,0 +1,600 @@
+
+*** Running vivado
+    with args -log bd_20f1_v_hdmi_rx_0.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source bd_20f1_v_hdmi_rx_0.tcl
+
+
+****** Vivado v2024.2 (64-bit)
+  **** SW Build 5239630 on Fri Nov 08 22:34:34 MST 2024
+  **** IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
+  **** SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
+  **** Start of session at: Sat Apr 18 23:56:47 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source bd_20f1_v_hdmi_rx_0.tcl -notrace
+create_project: Time (s): cpu = 00:00:09 ; elapsed = 00:00:09 . Memory (MB): peak = 1538.559 ; gain = 5.984 ; free physical = 58612 ; free virtual = 123592
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+WARNING: [IP_Flow 19-3685] Ignored loading user repository '/afs/ece.cmu.edu/usr/dzhang2/PYNQ/boards/ip/hls/color_convert_2/solution1/impl/ip'. The path is contained within another repository.
+INFO: [IP_Flow 19-1700] Loaded user IP repository '/afs/ece.cmu.edu/usr/dzhang2/ip_repo2'.
+INFO: [IP_Flow 19-1700] Loaded user IP repository '/afs/ece.cmu.edu/usr/dzhang2/ip_repo'.
+WARNING: [IP_Flow 19-3685] Ignored loading user repository '/afs/ece.cmu.edu/usr/dzhang2/PYNQ/boards/ip/hls/pixel_pack_2/solution1/impl/ip'. The path is contained within another repository.
+WARNING: [IP_Flow 19-3685] Ignored loading user repository '/afs/ece.cmu.edu/usr/dzhang2/PYNQ/boards/ip/hls/pixel_unpack_2/solution1/impl/ip'. The path is contained within another repository.
+WARNING: [IP_Flow 19-3685] Ignored loading user repository '/afs/ece.cmu.edu/usr/dzhang2/PYNQ/boards/ip/hls/trace_cntrl_32/solution1/impl/ip'. The path is contained within another repository.
+WARNING: [IP_Flow 19-3685] Ignored loading user repository '/afs/ece.cmu.edu/usr/dzhang2/PYNQ/boards/ip/hls/trace_cntrl_64/solution1/impl/ip'. The path is contained within another repository.
+INFO: [IP_Flow 19-1700] Loaded user IP repository '/afs/ece.cmu.edu/usr/dzhang2/PYNQ/boards/ip'.
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository '/afs/ece.cmu.edu/support/xilinx/xilinx.release/Vivado-2024.2/Vivado/2024.2/data/ip'.
+INFO: [IP_Flow 19-6924] IPCACHE: Running cache check for IP inst: bd_20f1_v_hdmi_rx_0
+Command: synth_design -top bd_20f1_v_hdmi_rx_0 -part xczu7ev-ffvc1156-2-e -incremental_mode off -mode out_of_context
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xczu7ev'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xczu7ev'
+INFO: [Device 21-403] Loading part xczu7ev-ffvc1156-2-e
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 7 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 213066
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:06 ; elapsed = 00:00:06 . Memory (MB): peak = 2858.691 ; gain = 123.688 ; free physical = 55512 ; free virtual = 120486
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'bd_20f1_v_hdmi_rx_0' [/scratch/base/base.gen/sources_1/bd/base/ip/base_frontend_0/bd_0/ip/ip_0/synth/bd_20f1_v_hdmi_rx_0.sv:53]
+INFO: [Synth 8-6157] synthesizing module 'RAM64X1S' [/afs/ece.cmu.edu/support/xilinx/xilinx.release/Vivado-2024.2/Vivado/2024.2/scripts/rt/data/unisim_comp.v:138342]
+INFO: [Synth 8-6155] done synthesizing module 'RAM64X1S' (0#1) [/afs/ece.cmu.edu/support/xilinx/xilinx.release/Vivado-2024.2/Vivado/2024.2/scripts/rt/data/unisim_comp.v:138342]
+INFO: [Synth 8-6157] synthesizing module 'xpm_cdc_single' [/afs/ece.cmu.edu/support/xilinx/xilinx.release/Vivado-2024.2/Vivado/2024.2/data/ip/xpm/xpm_cdc/hdl/xpm_cdc.sv:152]
+INFO: [Synth 8-6155] done synthesizing module 'xpm_cdc_single' (0#1) [/afs/ece.cmu.edu/support/xilinx/xilinx.release/Vivado-2024.2/Vivado/2024.2/data/ip/xpm/xpm_cdc/hdl/xpm_cdc.sv:152]
+INFO: [Synth 8-6157] synthesizing module 'xpm_cdc_sync_rst' [/afs/ece.cmu.edu/support/xilinx/xilinx.release/Vivado-2024.2/Vivado/2024.2/data/ip/xpm/xpm_cdc/hdl/xpm_cdc.sv:1059]
+INFO: [Synth 8-6155] done synthesizing module 'xpm_cdc_sync_rst' (0#1) [/afs/ece.cmu.edu/support/xilinx/xilinx.release/Vivado-2024.2/Vivado/2024.2/data/ip/xpm/xpm_cdc/hdl/xpm_cdc.sv:1059]
+INFO: [Synth 8-6157] synthesizing module 'xpm_cdc_gray' [/afs/ece.cmu.edu/support/xilinx/xilinx.release/Vivado-2024.2/Vivado/2024.2/data/ip/xpm/xpm_cdc/hdl/xpm_cdc.sv:283]
+INFO: [Synth 8-6155] done synthesizing module 'xpm_cdc_gray' (0#1) [/afs/ece.cmu.edu/support/xilinx/xilinx.release/Vivado-2024.2/Vivado/2024.2/data/ip/xpm/xpm_cdc/hdl/xpm_cdc.sv:283]
+INFO: [Synth 8-6157] synthesizing module 'xpm_cdc_handshake' [/afs/ece.cmu.edu/support/xilinx/xilinx.release/Vivado-2024.2/Vivado/2024.2/data/ip/xpm/xpm_cdc/hdl/xpm_cdc.sv:468]
+INFO: [Synth 8-6157] synthesizing module 'xpm_cdc_single__parameterized0' [/afs/ece.cmu.edu/support/xilinx/xilinx.release/Vivado-2024.2/Vivado/2024.2/data/ip/xpm/xpm_cdc/hdl/xpm_cdc.sv:152]
+INFO: [Synth 8-6155] done synthesizing module 'xpm_cdc_single__parameterized0' (0#1) [/afs/ece.cmu.edu/support/xilinx/xilinx.release/Vivado-2024.2/Vivado/2024.2/data/ip/xpm/xpm_cdc/hdl/xpm_cdc.sv:152]
+INFO: [Synth 8-6155] done synthesizing module 'xpm_cdc_handshake' (0#1) [/afs/ece.cmu.edu/support/xilinx/xilinx.release/Vivado-2024.2/Vivado/2024.2/data/ip/xpm/xpm_cdc/hdl/xpm_cdc.sv:468]
+INFO: [Synth 8-6157] synthesizing module 'xpm_cdc_handshake__parameterized0' [/afs/ece.cmu.edu/support/xilinx/xilinx.release/Vivado-2024.2/Vivado/2024.2/data/ip/xpm/xpm_cdc/hdl/xpm_cdc.sv:468]
+INFO: [Synth 8-6155] done synthesizing module 'xpm_cdc_handshake__parameterized0' (0#1) [/afs/ece.cmu.edu/support/xilinx/xilinx.release/Vivado-2024.2/Vivado/2024.2/data/ip/xpm/xpm_cdc/hdl/xpm_cdc.sv:468]
+INFO: [Synth 8-6157] synthesizing module 'xpm_cdc_handshake__parameterized1' [/afs/ece.cmu.edu/support/xilinx/xilinx.release/Vivado-2024.2/Vivado/2024.2/data/ip/xpm/xpm_cdc/hdl/xpm_cdc.sv:468]
+INFO: [Synth 8-6155] done synthesizing module 'xpm_cdc_handshake__parameterized1' (0#1) [/afs/ece.cmu.edu/support/xilinx/xilinx.release/Vivado-2024.2/Vivado/2024.2/data/ip/xpm/xpm_cdc/hdl/xpm_cdc.sv:468]
+INFO: [Synth 8-6157] synthesizing module 'xpm_cdc_handshake__parameterized2' [/afs/ece.cmu.edu/support/xilinx/xilinx.release/Vivado-2024.2/Vivado/2024.2/data/ip/xpm/xpm_cdc/hdl/xpm_cdc.sv:468]
+INFO: [Synth 8-6155] done synthesizing module 'xpm_cdc_handshake__parameterized2' (0#1) [/afs/ece.cmu.edu/support/xilinx/xilinx.release/Vivado-2024.2/Vivado/2024.2/data/ip/xpm/xpm_cdc/hdl/xpm_cdc.sv:468]
+INFO: [Synth 8-6157] synthesizing module 'xpm_cdc_gray__parameterized0' [/afs/ece.cmu.edu/support/xilinx/xilinx.release/Vivado-2024.2/Vivado/2024.2/data/ip/xpm/xpm_cdc/hdl/xpm_cdc.sv:283]
+INFO: [Synth 8-6155] done synthesizing module 'xpm_cdc_gray__parameterized0' (0#1) [/afs/ece.cmu.edu/support/xilinx/xilinx.release/Vivado-2024.2/Vivado/2024.2/data/ip/xpm/xpm_cdc/hdl/xpm_cdc.sv:283]
+INFO: [Synth 8-6157] synthesizing module 'xpm_cdc_handshake__parameterized3' [/afs/ece.cmu.edu/support/xilinx/xilinx.release/Vivado-2024.2/Vivado/2024.2/data/ip/xpm/xpm_cdc/hdl/xpm_cdc.sv:468]
+INFO: [Synth 8-6155] done synthesizing module 'xpm_cdc_handshake__parameterized3' (0#1) [/afs/ece.cmu.edu/support/xilinx/xilinx.release/Vivado-2024.2/Vivado/2024.2/data/ip/xpm/xpm_cdc/hdl/xpm_cdc.sv:468]
+INFO: [Synth 8-6157] synthesizing module 'xpm_cdc_handshake__parameterized4' [/afs/ece.cmu.edu/support/xilinx/xilinx.release/Vivado-2024.2/Vivado/2024.2/data/ip/xpm/xpm_cdc/hdl/xpm_cdc.sv:468]
+INFO: [Synth 8-6155] done synthesizing module 'xpm_cdc_handshake__parameterized4' (0#1) [/afs/ece.cmu.edu/support/xilinx/xilinx.release/Vivado-2024.2/Vivado/2024.2/data/ip/xpm/xpm_cdc/hdl/xpm_cdc.sv:468]
+INFO: [Synth 8-6157] synthesizing module 'xpm_cdc_handshake__parameterized5' [/afs/ece.cmu.edu/support/xilinx/xilinx.release/Vivado-2024.2/Vivado/2024.2/data/ip/xpm/xpm_cdc/hdl/xpm_cdc.sv:468]
+INFO: [Synth 8-6155] done synthesizing module 'xpm_cdc_handshake__parameterized5' (0#1) [/afs/ece.cmu.edu/support/xilinx/xilinx.release/Vivado-2024.2/Vivado/2024.2/data/ip/xpm/xpm_cdc/hdl/xpm_cdc.sv:468]
+INFO: [Synth 8-6157] synthesizing module 'xpm_cdc_handshake__parameterized6' [/afs/ece.cmu.edu/support/xilinx/xilinx.release/Vivado-2024.2/Vivado/2024.2/data/ip/xpm/xpm_cdc/hdl/xpm_cdc.sv:468]
+INFO: [Synth 8-6155] done synthesizing module 'xpm_cdc_handshake__parameterized6' (0#1) [/afs/ece.cmu.edu/support/xilinx/xilinx.release/Vivado-2024.2/Vivado/2024.2/data/ip/xpm/xpm_cdc/hdl/xpm_cdc.sv:468]
+INFO: [Synth 8-6157] synthesizing module 'xpm_cdc_async_rst' [/afs/ece.cmu.edu/support/xilinx/xilinx.release/Vivado-2024.2/Vivado/2024.2/data/ip/xpm/xpm_cdc/hdl/xpm_cdc.sv:1175]
+INFO: [Synth 8-6155] done synthesizing module 'xpm_cdc_async_rst' (0#1) [/afs/ece.cmu.edu/support/xilinx/xilinx.release/Vivado-2024.2/Vivado/2024.2/data/ip/xpm/xpm_cdc/hdl/xpm_cdc.sv:1175]
+INFO: [Synth 8-6155] done synthesizing module 'bd_20f1_v_hdmi_rx_0' (0#1) [/scratch/base/base.gen/sources_1/bd/base/ip/base_frontend_0/bd_0/ip/ip_0/synth/bd_20f1_v_hdmi_rx_0.sv:53]
+WARNING: [Synth 8-6014] Unused sequential element dest_out_bin_ff_reg was removed.  [/afs/ece.cmu.edu/support/xilinx/xilinx.release/Vivado-2024.2/Vivado/2024.2/data/ip/xpm/xpm_cdc/hdl/xpm_cdc.sv:417]
+WARNING: [Synth 8-6014] Unused sequential element dest_out_bin_ff_reg was removed.  [/afs/ece.cmu.edu/support/xilinx/xilinx.release/Vivado-2024.2/Vivado/2024.2/data/ip/xpm/xpm_cdc/hdl/xpm_cdc.sv:417]
+WARNING: [Synth 8-7129] Port src_clk in module xpm_cdc_single__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dest_ack in module xpm_cdc_handshake__parameterized1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port SRC_RST_IN in module v_hdmi_rx_v3_0_5_lib_cdc__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port DST_RST_IN in module v_hdmi_rx_v3_0_5_lib_cdc__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dest_ack in module xpm_cdc_handshake is either unconnected or has no load
+WARNING: [Synth 8-7129] Port SRC_RST_IN in module v_hdmi_rx_v3_0_5_lib_cdc is either unconnected or has no load
+WARNING: [Synth 8-7129] Port DST_RST_IN in module v_hdmi_rx_v3_0_5_lib_cdc is either unconnected or has no load
+WARNING: [Synth 8-7129] Port RST_IN in module v_hdmi_rx_v3_0_5_pkt_ecc__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port SOP_IN in module v_hdmi_rx_v3_0_5_pkt_ecc__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port EOP_IN in module v_hdmi_rx_v3_0_5_pkt_ecc__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port RST_IN in module v_hdmi_rx_v3_0_5_pkt_ecc is either unconnected or has no load
+WARNING: [Synth 8-7129] Port SOP_IN in module v_hdmi_rx_v3_0_5_pkt_ecc is either unconnected or has no load
+WARNING: [Synth 8-7129] Port EOP_IN in module v_hdmi_rx_v3_0_5_pkt_ecc is either unconnected or has no load
+WARNING: [Synth 8-7129] Port LNK_CH1_IN\.id in module v_hdmi_rx_v3_0_5_demux is either unconnected or has no load
+WARNING: [Synth 8-7129] Port LNK_CH1_IN\.sop in module v_hdmi_rx_v3_0_5_demux is either unconnected or has no load
+WARNING: [Synth 8-7129] Port LNK_CH1_IN\.eop in module v_hdmi_rx_v3_0_5_demux is either unconnected or has no load
+WARNING: [Synth 8-7129] Port LNK_CH1_IN\.strb[1] in module v_hdmi_rx_v3_0_5_demux is either unconnected or has no load
+WARNING: [Synth 8-7129] Port LNK_CH1_IN\.strb[0] in module v_hdmi_rx_v3_0_5_demux is either unconnected or has no load
+WARNING: [Synth 8-7129] Port LNK_CH1_IN\.vld in module v_hdmi_rx_v3_0_5_demux is either unconnected or has no load
+WARNING: [Synth 8-7129] Port LNK_CH2_IN\.id in module v_hdmi_rx_v3_0_5_demux is either unconnected or has no load
+WARNING: [Synth 8-7129] Port LNK_CH2_IN\.sop in module v_hdmi_rx_v3_0_5_demux is either unconnected or has no load
+WARNING: [Synth 8-7129] Port LNK_CH2_IN\.eop in module v_hdmi_rx_v3_0_5_demux is either unconnected or has no load
+WARNING: [Synth 8-7129] Port LNK_CH2_IN\.strb[1] in module v_hdmi_rx_v3_0_5_demux is either unconnected or has no load
+WARNING: [Synth 8-7129] Port LNK_CH2_IN\.strb[0] in module v_hdmi_rx_v3_0_5_demux is either unconnected or has no load
+WARNING: [Synth 8-7129] Port LNK_CH2_IN\.vld in module v_hdmi_rx_v3_0_5_demux is either unconnected or has no load
+WARNING: [Synth 8-7129] Port RST_IN in module v_hdmi_rx_v3_0_5_demux is either unconnected or has no load
+WARNING: [Synth 8-7129] Port CLK_IN in module v_hdmi_rx_v3_0_5_demux is either unconnected or has no load
+WARNING: [Synth 8-7129] Port CKE_IN in module v_hdmi_rx_v3_0_5_demux is either unconnected or has no load
+WARNING: [Synth 8-7129] Port CTL_IN[4] in module v_hdmi_rx_v3_0_5_chk is either unconnected or has no load
+WARNING: [Synth 8-7129] Port CTL_IN[3] in module v_hdmi_rx_v3_0_5_chk is either unconnected or has no load
+WARNING: [Synth 8-7129] Port CTL_IN[1] in module v_hdmi_rx_v3_0_5_chk is either unconnected or has no load
+WARNING: [Synth 8-7129] Port CTL_IN[0] in module v_hdmi_rx_v3_0_5_chk is either unconnected or has no load
+WARNING: [Synth 8-7129] Port RST_IN in module v_hdmi_rx_v3_0_5_vid_vgb_pix is either unconnected or has no load
+WARNING: [Synth 8-7129] Port LNK_IN\.id in module v_hdmi_rx_v3_0_5_vid__parameterized1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port LNK_IN\.sop in module v_hdmi_rx_v3_0_5_vid__parameterized1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port LNK_IN\.eop in module v_hdmi_rx_v3_0_5_vid__parameterized1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port LNK_IN\.strb[1] in module v_hdmi_rx_v3_0_5_vid__parameterized1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port LNK_IN\.strb[0] in module v_hdmi_rx_v3_0_5_vid__parameterized1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port LNK_IN\.vld in module v_hdmi_rx_v3_0_5_vid__parameterized1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port HDS_IN\.ts_err in module v_hdmi_rx_v3_0_5_vid__parameterized1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port CFG_CD_IN[1] in module v_hdmi_rx_v3_0_5_vid__parameterized1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port CFG_CD_IN[0] in module v_hdmi_rx_v3_0_5_vid__parameterized1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port CFG_PP_IN[3] in module v_hdmi_rx_v3_0_5_vid__parameterized1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port CFG_PP_IN[2] in module v_hdmi_rx_v3_0_5_vid__parameterized1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port CFG_PP_IN[1] in module v_hdmi_rx_v3_0_5_vid__parameterized1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port CFG_PP_IN[0] in module v_hdmi_rx_v3_0_5_vid__parameterized1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port HDS_ERR_IN in module v_hdmi_rx_v3_0_5_vid__parameterized1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port HDS_IN\.vgb[1] in module v_hdmi_rx_v3_0_5_gb__parameterized1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port HDS_IN\.vgb[0] in module v_hdmi_rx_v3_0_5_gb__parameterized1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port HDS_IN\.dlgb[1] in module v_hdmi_rx_v3_0_5_gb__parameterized1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port HDS_IN\.dlgb[0] in module v_hdmi_rx_v3_0_5_gb__parameterized1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port HDS_IN\.dtgb[1] in module v_hdmi_rx_v3_0_5_gb__parameterized1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port HDS_IN\.dtgb[0] in module v_hdmi_rx_v3_0_5_gb__parameterized1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port HDS_IN\.vid_act[1] in module v_hdmi_rx_v3_0_5_gb__parameterized1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port HDS_IN\.vid_act[0] in module v_hdmi_rx_v3_0_5_gb__parameterized1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port HDS_IN\.dat_act[1] in module v_hdmi_rx_v3_0_5_gb__parameterized1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port HDS_IN\.dat_act[0] in module v_hdmi_rx_v3_0_5_gb__parameterized1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port HDS_IN\.sof in module v_hdmi_rx_v3_0_5_gb__parameterized1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port HDS_IN\.sol in module v_hdmi_rx_v3_0_5_gb__parameterized1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port CFG_SCRM_EN_IN in module v_hdmi_rx_v3_0_5_gb__parameterized1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port HDS0_IN\.wa_sd in module v_hdmi_rx_v3_0_5_aln__parameterized1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port HDS0_IN\.pha_sd_out[3] in module v_hdmi_rx_v3_0_5_aln__parameterized1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port HDS0_IN\.pha_sd_out[2] in module v_hdmi_rx_v3_0_5_aln__parameterized1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port HDS1_IN\.wa_sd in module v_hdmi_rx_v3_0_5_aln__parameterized1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port HDS1_IN\.pha_ph[1] in module v_hdmi_rx_v3_0_5_aln__parameterized1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port HDS1_IN\.pha_ph[0] in module v_hdmi_rx_v3_0_5_aln__parameterized1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port HDS1_IN\.pha_sd_out[3] in module v_hdmi_rx_v3_0_5_aln__parameterized1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port HDS1_IN\.pha_sd_out[2] in module v_hdmi_rx_v3_0_5_aln__parameterized1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port HDS1_IN\.sof in module v_hdmi_rx_v3_0_5_aln__parameterized1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port HDS1_IN\.sol in module v_hdmi_rx_v3_0_5_aln__parameterized1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port LNK_IN\.id in module v_hdmi_rx_v3_0_5_vid__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port LNK_IN\.sop in module v_hdmi_rx_v3_0_5_vid__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port LNK_IN\.eop in module v_hdmi_rx_v3_0_5_vid__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port LNK_IN\.strb[1] in module v_hdmi_rx_v3_0_5_vid__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port LNK_IN\.strb[0] in module v_hdmi_rx_v3_0_5_vid__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port LNK_IN\.vld in module v_hdmi_rx_v3_0_5_vid__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port HDS_IN\.ts_err in module v_hdmi_rx_v3_0_5_vid__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port CFG_CD_IN[1] in module v_hdmi_rx_v3_0_5_vid__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port CFG_CD_IN[0] in module v_hdmi_rx_v3_0_5_vid__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port CFG_PP_IN[3] in module v_hdmi_rx_v3_0_5_vid__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port CFG_PP_IN[2] in module v_hdmi_rx_v3_0_5_vid__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port CFG_PP_IN[1] in module v_hdmi_rx_v3_0_5_vid__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port CFG_PP_IN[0] in module v_hdmi_rx_v3_0_5_vid__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port HDS_ERR_IN in module v_hdmi_rx_v3_0_5_vid__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port HDS_IN\.vgb[1] in module v_hdmi_rx_v3_0_5_gb__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port HDS_IN\.vgb[0] in module v_hdmi_rx_v3_0_5_gb__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port HDS_IN\.dlgb[1] in module v_hdmi_rx_v3_0_5_gb__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port HDS_IN\.dlgb[0] in module v_hdmi_rx_v3_0_5_gb__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port HDS_IN\.dtgb[1] in module v_hdmi_rx_v3_0_5_gb__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port HDS_IN\.dtgb[0] in module v_hdmi_rx_v3_0_5_gb__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port HDS_IN\.sof in module v_hdmi_rx_v3_0_5_gb__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port HDS_IN\.sol in module v_hdmi_rx_v3_0_5_gb__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port LNK_IN\.gb[1] in module v_hdmi_rx_v3_0_5_gb__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port LNK_IN\.gb[0] in module v_hdmi_rx_v3_0_5_gb__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port CFG_MODE_IN in module v_hdmi_rx_v3_0_5_gb__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port CFG_SCRM_EN_IN in module v_hdmi_rx_v3_0_5_gb__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port HDS0_IN\.wa_sd in module v_hdmi_rx_v3_0_5_aln__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port HDS0_IN\.pha_sd_out[3] in module v_hdmi_rx_v3_0_5_aln__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port HDS0_IN\.pha_sd_out[2] in module v_hdmi_rx_v3_0_5_aln__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port HDS1_IN\.wa_sd in module v_hdmi_rx_v3_0_5_aln__parameterized0 is either unconnected or has no load
+INFO: [Common 17-14] Message 'Synth 8-7129' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:11 ; elapsed = 00:00:12 . Memory (MB): peak = 3066.230 ; gain = 331.227 ; free physical = 55272 ; free virtual = 120252
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:12 ; elapsed = 00:00:13 . Memory (MB): peak = 3066.230 ; gain = 331.227 ; free physical = 55274 ; free virtual = 120254
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:12 ; elapsed = 00:00:13 . Memory (MB): peak = 3066.230 ; gain = 331.227 ; free physical = 55274 ; free virtual = 120254
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00.15 ; elapsed = 00:00:00.15 . Memory (MB): peak = 3074.230 ; gain = 0.000 ; free physical = 55252 ; free virtual = 120232
+INFO: [Netlist 29-17] Analyzing 1 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [/scratch/base/base.gen/sources_1/bd/base/ip/base_frontend_0/bd_0/ip/ip_0/bd_20f1_v_hdmi_rx_0_ooc.xdc] for cell 'inst'
+create_clock: Time (s): cpu = 00:00:06 ; elapsed = 00:00:06 . Memory (MB): peak = 3201.074 ; gain = 0.000 ; free physical = 55225 ; free virtual = 120205
+Finished Parsing XDC File [/scratch/base/base.gen/sources_1/bd/base/ip/base_frontend_0/bd_0/ip/ip_0/bd_20f1_v_hdmi_rx_0_ooc.xdc] for cell 'inst'
+Parsing XDC File [/scratch/base/base.runs/bd_20f1_v_hdmi_rx_0_synth_1/dont_touch.xdc]
+Finished Parsing XDC File [/scratch/base/base.runs/bd_20f1_v_hdmi_rx_0_synth_1/dont_touch.xdc]
+Parsing XDC File [/scratch/base/base.gen/sources_1/bd/base/ip/base_frontend_0/bd_0/ip/ip_0/bd_20f1_v_hdmi_rx_0_core.xdc] for cell 'inst'
+Finished Parsing XDC File [/scratch/base/base.gen/sources_1/bd/base/ip/base_frontend_0/bd_0/ip/ip_0/bd_20f1_v_hdmi_rx_0_core.xdc] for cell 'inst'
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [/scratch/base/base.gen/sources_1/bd/base/ip/base_frontend_0/bd_0/ip/ip_0/bd_20f1_v_hdmi_rx_0_core.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/bd_20f1_v_hdmi_rx_0_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/bd_20f1_v_hdmi_rx_0_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [/afs/ece.cmu.edu/support/xilinx/xilinx.release/Vivado-2024.2/Vivado/2024.2/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_gray.tcl]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/bd_20f1_v_hdmi_rx_0_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/bd_20f1_v_hdmi_rx_0_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [/afs/ece.cmu.edu/support/xilinx/xilinx.release/Vivado-2024.2/Vivado/2024.2/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_handshake.tcl]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/bd_20f1_v_hdmi_rx_0_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/bd_20f1_v_hdmi_rx_0_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [/afs/ece.cmu.edu/support/xilinx/xilinx.release/Vivado-2024.2/Vivado/2024.2/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_single.tcl]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/bd_20f1_v_hdmi_rx_0_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/bd_20f1_v_hdmi_rx_0_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+INFO: [Project 1-1714] 116 XPM XDC files have been applied to the design.
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3201.074 ; gain = 0.000 ; free physical = 55225 ; free virtual = 120206
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 1 instances were transformed.
+  RAM64X1S => RAM64X1S (RAMS64E): 1 instance 
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00.43 ; elapsed = 00:00:00.22 . Memory (MB): peak = 3201.074 ; gain = 0.000 ; free physical = 55225 ; free virtual = 120206
+INFO: [Designutils 20-5008] Incremental synthesis strategy off
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:31 ; elapsed = 00:00:31 . Memory (MB): peak = 3201.074 ; gain = 466.070 ; free physical = 55220 ; free virtual = 120203
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xczu7ev-ffvc1156-2-e
+INFO: [Synth 8-6742] Reading net delay rules and data
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:31 ; elapsed = 00:00:31 . Memory (MB): peak = 3209.078 ; gain = 474.074 ; free physical = 55220 ; free virtual = 120203
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+Applied set_property KEEP_HIERARCHY = SOFT for inst. (constraint file  /scratch/base/base.runs/bd_20f1_v_hdmi_rx_0_synth_1/dont_touch.xdc, line 6).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/SYS_INST/CORE_INST/CH0_INST/LRST_XPM_ASYNC_INST. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/SYS_INST/CORE_INST/CH1_INST/LRST_XPM_ASYNC_INST. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/SYS_INST/CORE_INST/CH2_INST/LRST_XPM_ASYNC_INST. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/SYS_INST/VTD_INST/P_FIFO_INST/RP_CDA_INST/XPM_GRAY_INST. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/SYS_INST/VTD_INST/P_FIFO_INST/WP_CDA_INST/XPM_GRAY_INST. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/SYS_INST/CORE_INST/CH0_INST/VID_INST/\gen_ch0.DCS_FIFO_INST /RP_CDA_INST/XPM_GRAY_INST. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/SYS_INST/CORE_INST/CH0_INST/VID_INST/\gen_ch0.DCS_FIFO_INST /WP_CDA_INST/XPM_GRAY_INST. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/SYS_INST/CORE_INST/CH0_INST/VID_INST/PIX_FIFO_INST/RP_CDA_INST/XPM_GRAY_INST. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/SYS_INST/CORE_INST/CH0_INST/VID_INST/PIX_FIFO_INST/WP_CDA_INST/XPM_GRAY_INST. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/SYS_INST/CORE_INST/CH1_INST/VID_INST/PIX_FIFO_INST/RP_CDA_INST/XPM_GRAY_INST. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/SYS_INST/CORE_INST/CH1_INST/VID_INST/PIX_FIFO_INST/WP_CDA_INST/XPM_GRAY_INST. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/SYS_INST/CORE_INST/CH2_INST/VID_INST/PIX_FIFO_INST/RP_CDA_INST/XPM_GRAY_INST. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/SYS_INST/CORE_INST/CH2_INST/VID_INST/PIX_FIFO_INST/WP_CDA_INST/XPM_GRAY_INST. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/SYS_INST/AUX_INST/PKT_FIFO_INST/RP_CDA_INST/XPM_GRAY_INST. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/SYS_INST/AUX_INST/PKT_FIFO_INST/WP_CDA_INST/XPM_GRAY_INST. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/SYS_INST/AUD_INST/FIFO_INST/RP_CDA_INST/XPM_GRAY_INST. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/SYS_INST/AUD_INST/FIFO_INST/WP_CDA_INST/XPM_GRAY_INST. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/SYS_INST/AUX_INST/SCLK_AVI_CS_CDC_INST/\gen_handshake.XPM_INST . (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/SYS_INST/AUD_INST/SCLK_FMT_CDC_INST/\gen_handshake.XPM_INST . (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/SYS_INST/CORE_INST/SCLK_STA_SCRM_LOCK_CDC_INST/\gen_handshake.XPM_INST . (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/SYS_INST/VCLK_CD_CDC_INST/\gen_handshake.XPM_INST . (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/SYS_INST/AUD_INST/SCLK_ACR_CTS_CDC_INST/\gen_handshake.XPM_INST . (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/SYS_INST/AUD_INST/SCLK_ACR_N_CDC_INST/\gen_handshake.XPM_INST . (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/SYS_INST/AUD_INST/SCLK_AUD_CH_CDC_INST/\gen_handshake.XPM_INST . (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/SYS_INST/AUD_INST/SCLK_FIFO_FLUSH_CNT_CDC_INST/\gen_handshake.XPM_INST . (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/SYS_INST/AUX_INST/SCLK_AVI_VIC_CDC_INST/\gen_handshake.XPM_INST . (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/SYS_INST/AUX_INST/SCLK_GCP_CD_CDC_INST/\gen_handshake.XPM_INST . (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/SYS_INST/CORE_INST/CFG_CD_CDC_INST/\gen_handshake.XPM_INST . (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/SYS_INST/CORE_INST/VCLK_CFG_CD_CDC_INST/\gen_handshake.XPM_INST . (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/BRDG_CDC_INST/\gen_handshake.XPM_INST . (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/VIDEO_FORMAT_CDC_INST/\gen_handshake.XPM_INST . (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/SYS_INST/AUX_INST/SCLK_GCP_PP_CDC_INST/\gen_handshake.XPM_INST . (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/SYS_INST/CORE_INST/CFG_PP_CDC_INST/\gen_handshake.XPM_INST . (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/SYS_INST/STA_INST/\gen_err_cap[0].SCLK_LNK_ERR_CDC_INST /\gen_handshake.XPM_INST . (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/SYS_INST/STA_INST/\gen_err_cap[1].SCLK_LNK_ERR_CDC_INST /\gen_handshake.XPM_INST . (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/SYS_INST/STA_INST/\gen_err_cap[2].SCLK_LNK_ERR_CDC_INST /\gen_handshake.XPM_INST . (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/ET_DIS_CDC_INST/\gen_single.genblk1[0].XPM_INST . (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/SYS_INST/VTD_INST/SCLK_VID_RDY_CDC_INST/\gen_single.genblk1[0].XPM_INST . (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/SYS_INST/VTD_INST/SCLK_VID_HS_CDC_INST/\gen_single.genblk1[0].XPM_INST . (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/SYS_INST/VTD_INST/VCLK_CTRL_FLD_POL_SYNC_INST/\gen_single.genblk1[0].XPM_INST . (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/SYS_INST/LCLK_VID_VSYNC_CDC_INST/\gen_single.genblk1[0].XPM_INST . (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/SYS_INST/AUX_INST/SCLK_AVI_RDY_CDC_INST/\gen_single.genblk1[0].XPM_INST . (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/SYS_INST/AUX_INST/SCLK_GCP_AVMUTE_CDC_INST/\gen_single.genblk1[0].XPM_INST . (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/SYS_INST/AUX_INST/SCLK_GCP_RDY_CDC_INST/\gen_single.genblk1[0].XPM_INST . (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/SYS_INST/AUX_INST/SCLK_PKT_ERR_CDC_INST/\gen_single.genblk1[0].XPM_INST . (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/SYS_INST/AUX_INST/SCLK_GCP_CD_CHG_CDC_INST/\gen_single.genblk1[0].XPM_INST . (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/SYS_INST/AUX_INST/SCLK_HDMI_MODE_CDC_INST/\gen_single.genblk1[0].XPM_INST . (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/SYS_INST/AUX_INST/LCLK_CTRL_REG_RUN_CDC_INST/\gen_single.genblk1[0].XPM_INST . (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/SYS_INST/AUX_INST/LCLK_GCP_CD_CHG_ACK_CDC_INST/\gen_single.genblk1[0].XPM_INST . (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/SYS_INST/AUD_INST/SCLK_AUD_ACT_CDC_INST/\gen_single.genblk1[0].XPM_INST . (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/SYS_INST/AUD_INST/SCLK_AUD_PRO_UPD_CDC_INST/\gen_single.genblk1[0].XPM_INST . (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/SYS_INST/AUD_INST/LCLK_CTRL_REG_RUN_CDC_INST/\gen_single.genblk1[0].XPM_INST . (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/SYS_INST/AUD_INST/LCLK_CTRL_REG_MUTE_EN_CDC_INST/\gen_single.genblk1[0].XPM_INST . (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/SYS_INST/AUD_INST/ACLK_CTRL_REG_RUN_CDC_INST/\gen_single.genblk1[0].XPM_INST . (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/SYS_INST/AUD_INST/ACLK_FLUSH_CLR_CDC_INST/REQ_SYNC_INST/\gen_single.genblk1[0].XPM_INST . (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/SYS_INST/STA_INST/LRST_CDC_INST/\gen_single.genblk1[0].XPM_INST . (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/SYS_INST/STA_INST/LCLK_CLR_CDC_INST/\gen_single.genblk1[0].XPM_INST . (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/SYS_INST/STA_INST/LCLK_PKT_ECC_ERR_CDC_INST/REQ_SYNC_INST/\gen_single.genblk1[0].XPM_INST . (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/SYS_INST/CORE_INST/CFG_MODE_CDC_INST/\gen_single.genblk1[0].XPM_INST . (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/SYS_INST/CORE_INST/CFG_LNK_CDC_INST/\gen_single.genblk1[0].XPM_INST . (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/SYS_INST/CORE_INST/CFG_SCRM_EN_CDC_INST/\gen_single.genblk1[0].XPM_INST . (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/SYS_INST/CORE_INST/CH0_INST/VID_INST/\gen_ch0.VCLK_VGB_RST_CDC_INST /\gen_single.genblk1[0].XPM_INST . (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/SYS_INST/CORE_INST/LCLK_TS_ERR_CDC_INST/\gen_single.genblk1[0].XPM_INST . (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/SYS_INST/CORE_INST/SCLK_STA_ALN_LOCK_CDC_INST/\gen_single.genblk1[0].XPM_INST . (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/SYS_INST/WA_CHG0_CDC_INST/REQ_SYNC_INST/\gen_single.genblk1[0].XPM_INST . (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/SYS_INST/WA_CHG1_CDC_INST/REQ_SYNC_INST/\gen_single.genblk1[0].XPM_INST . (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/SYS_INST/WA_CHG2_CDC_INST/REQ_SYNC_INST/\gen_single.genblk1[0].XPM_INST . (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/SYS_INST/VID_BRDG_OVERFLOW_CDC_INST/\gen_single.genblk1[0].XPM_INST . (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/AXIS_EN_CDC_INST/\gen_single.genblk1[0].XPM_INST . (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/SYS_INST/AUX_INST/SCLK_LNK_RST_CAP_INST/XPM_INST. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/SYS_INST/CD_INST/DET_SYNC_INST/XPM_INST. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/SYS_INST/AUX_INST/SCLK_AVI_CS_CDC_INST/\gen_handshake.XPM_INST /xpm_cdc_single_dest2src_inst. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/SYS_INST/AUX_INST/SCLK_AVI_VIC_CDC_INST/\gen_handshake.XPM_INST /xpm_cdc_single_dest2src_inst. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/SYS_INST/AUX_INST/SCLK_GCP_CD_CDC_INST/\gen_handshake.XPM_INST /xpm_cdc_single_dest2src_inst. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/SYS_INST/AUX_INST/SCLK_GCP_PP_CDC_INST/\gen_handshake.XPM_INST /xpm_cdc_single_dest2src_inst. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/SYS_INST/AUD_INST/SCLK_ACR_CTS_CDC_INST/\gen_handshake.XPM_INST /xpm_cdc_single_dest2src_inst. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/SYS_INST/AUD_INST/SCLK_ACR_N_CDC_INST/\gen_handshake.XPM_INST /xpm_cdc_single_dest2src_inst. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/SYS_INST/AUD_INST/SCLK_FMT_CDC_INST/\gen_handshake.XPM_INST /xpm_cdc_single_dest2src_inst. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/SYS_INST/AUD_INST/SCLK_AUD_CH_CDC_INST/\gen_handshake.XPM_INST /xpm_cdc_single_dest2src_inst. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/SYS_INST/AUD_INST/SCLK_FIFO_FLUSH_CNT_CDC_INST/\gen_handshake.XPM_INST /xpm_cdc_single_dest2src_inst. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/SYS_INST/STA_INST/\gen_err_cap[0].SCLK_LNK_ERR_CDC_INST /\gen_handshake.XPM_INST /xpm_cdc_single_dest2src_inst. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/SYS_INST/STA_INST/\gen_err_cap[1].SCLK_LNK_ERR_CDC_INST /\gen_handshake.XPM_INST /xpm_cdc_single_dest2src_inst. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/SYS_INST/STA_INST/\gen_err_cap[2].SCLK_LNK_ERR_CDC_INST /\gen_handshake.XPM_INST /xpm_cdc_single_dest2src_inst. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/SYS_INST/CORE_INST/CFG_CD_CDC_INST/\gen_handshake.XPM_INST /xpm_cdc_single_dest2src_inst. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/SYS_INST/CORE_INST/CFG_PP_CDC_INST/\gen_handshake.XPM_INST /xpm_cdc_single_dest2src_inst. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/SYS_INST/CORE_INST/VCLK_CFG_CD_CDC_INST/\gen_handshake.XPM_INST /xpm_cdc_single_dest2src_inst. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/SYS_INST/CORE_INST/SCLK_STA_SCRM_LOCK_CDC_INST/\gen_handshake.XPM_INST /xpm_cdc_single_dest2src_inst. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/SYS_INST/VCLK_CD_CDC_INST/\gen_handshake.XPM_INST /xpm_cdc_single_dest2src_inst. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/BRDG_CDC_INST/\gen_handshake.XPM_INST /xpm_cdc_single_dest2src_inst. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/VIDEO_FORMAT_CDC_INST/\gen_handshake.XPM_INST /xpm_cdc_single_dest2src_inst. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/SYS_INST/AUX_INST/SCLK_AVI_CS_CDC_INST/\gen_handshake.XPM_INST /xpm_cdc_single_src2dest_inst. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/SYS_INST/AUX_INST/SCLK_AVI_VIC_CDC_INST/\gen_handshake.XPM_INST /xpm_cdc_single_src2dest_inst. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/SYS_INST/AUX_INST/SCLK_GCP_CD_CDC_INST/\gen_handshake.XPM_INST /xpm_cdc_single_src2dest_inst. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/SYS_INST/AUX_INST/SCLK_GCP_PP_CDC_INST/\gen_handshake.XPM_INST /xpm_cdc_single_src2dest_inst. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/SYS_INST/AUD_INST/SCLK_ACR_CTS_CDC_INST/\gen_handshake.XPM_INST /xpm_cdc_single_src2dest_inst. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/SYS_INST/AUD_INST/SCLK_ACR_N_CDC_INST/\gen_handshake.XPM_INST /xpm_cdc_single_src2dest_inst. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/SYS_INST/AUD_INST/SCLK_FMT_CDC_INST/\gen_handshake.XPM_INST /xpm_cdc_single_src2dest_inst. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/SYS_INST/AUD_INST/SCLK_AUD_CH_CDC_INST/\gen_handshake.XPM_INST /xpm_cdc_single_src2dest_inst. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/SYS_INST/AUD_INST/SCLK_FIFO_FLUSH_CNT_CDC_INST/\gen_handshake.XPM_INST /xpm_cdc_single_src2dest_inst. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/SYS_INST/STA_INST/\gen_err_cap[0].SCLK_LNK_ERR_CDC_INST /\gen_handshake.XPM_INST /xpm_cdc_single_src2dest_inst. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/SYS_INST/STA_INST/\gen_err_cap[1].SCLK_LNK_ERR_CDC_INST /\gen_handshake.XPM_INST /xpm_cdc_single_src2dest_inst. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/SYS_INST/STA_INST/\gen_err_cap[2].SCLK_LNK_ERR_CDC_INST /\gen_handshake.XPM_INST /xpm_cdc_single_src2dest_inst. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/SYS_INST/CORE_INST/CFG_CD_CDC_INST/\gen_handshake.XPM_INST /xpm_cdc_single_src2dest_inst. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/SYS_INST/CORE_INST/CFG_PP_CDC_INST/\gen_handshake.XPM_INST /xpm_cdc_single_src2dest_inst. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/SYS_INST/CORE_INST/VCLK_CFG_CD_CDC_INST/\gen_handshake.XPM_INST /xpm_cdc_single_src2dest_inst. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/SYS_INST/CORE_INST/SCLK_STA_SCRM_LOCK_CDC_INST/\gen_handshake.XPM_INST /xpm_cdc_single_src2dest_inst. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/SYS_INST/VCLK_CD_CDC_INST/\gen_handshake.XPM_INST /xpm_cdc_single_src2dest_inst. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/BRDG_CDC_INST/\gen_handshake.XPM_INST /xpm_cdc_single_src2dest_inst. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/VIDEO_FORMAT_CDC_INST/\gen_handshake.XPM_INST /xpm_cdc_single_src2dest_inst. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/ARST_INST. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/M_AXIS_VIDEO_RST_CDC_INST. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/SRST_INST. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/SYS_INST/VRST_INST/XPM_RST_INST. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/SYS_INST/LRST_INST/XPM_RST_INST. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/VIDEO_RST_INST/XPM_RST_INST. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/AXIS_RST_INST/XPM_RST_INST. (constraint file  auto generated constraint).
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:32 ; elapsed = 00:00:32 . Memory (MB): peak = 3209.078 ; gain = 474.074 ; free physical = 55220 ; free virtual = 120204
+---------------------------------------------------------------------------------
+INFO: [Synth 8-802] inferred FSM for state register 'clk_sm_cur_reg' in module 'v_hdmi_rx_v3_0_5_axi'
+INFO: [Synth 8-802] inferred FSM for state register 'vclk_fsm_cur_reg' in module 'v_hdmi_rx_v3_0_5_vtd'
+INFO: [Synth 8-802] inferred FSM for state register 'aclk_sm_cur_reg' in module 'v_hdmi_rx_v3_0_5_aud'
+INFO: [Synth 8-802] inferred FSM for state register 'clk_sm_cur_reg' in module 'v_hdmi_rx_v3_0_5_aln'
+INFO: [Synth 8-802] inferred FSM for state register 'clk_sm_cur_reg' in module 'v_hdmi_rx_v3_0_5_aln__parameterized0'
+INFO: [Synth 8-802] inferred FSM for state register 'clk_sm_cur_reg' in module 'v_hdmi_rx_v3_0_5_aln__parameterized1'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                 sm_idle |                           000001 | 00000000000000000000000000000000
+                   sm_wr |                           000010 | 00000000000000000000000000000001
+               sm_wr_end |                           000100 | 00000000000000000000000000000010
+                   sm_rd |                           001000 | 00000000000000000000000000000011
+              sm_rd_loop |                           010000 | 00000000000000000000000000000100
+               sm_rd_end |                           100000 | 00000000000000000000000000000101
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'clk_sm_cur_reg' using encoding 'one-hot' in module 'v_hdmi_rx_v3_0_5_axi'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                fsm_fld0 |                                0 | 00000000000000000000000000000000
+                fsm_fld1 |                                1 | 00000000000000000000000000000001
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'vclk_fsm_cur_reg' using encoding 'sequential' in module 'v_hdmi_rx_v3_0_5_vtd'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                 sm_idle |                                0 | 00000000000000000000000000000000
+                  sm_aud |                                1 | 00000000000000000000000000000001
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'aclk_sm_cur_reg' using encoding 'sequential' in module 'v_hdmi_rx_v3_0_5_aud'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                  sm_rst |                             0000 | 00000000000000000000000000000000
+                 sm_init |                             0001 | 00000000000000000000000000000001
+                   sm_wa |                             0010 | 00000000000000000000000000000010
+              sm_pha_sof |                             0011 | 00000000000000000000000000000011
+              sm_pha_sol |                             0100 | 00000000000000000000000000000100
+              sm_pha_run |                             0101 | 00000000000000000000000000000101
+             sm_lat_init |                             0110 | 00000000000000000000000000000110
+              sm_lat_run |                             0111 | 00000000000000000000000000000111
+              sm_fifo_ld |                             1000 | 00000000000000000000000000001000
+             sm_fifo_run |                             1001 | 00000000000000000000000000001001
+            sm_lock_init |                             1010 | 00000000000000000000000000001010
+                 sm_lock |                             1011 | 00000000000000000000000000001011
+               sm_locked |                             1100 | 00000000000000000000000000001100
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'clk_sm_cur_reg' using encoding 'sequential' in module 'v_hdmi_rx_v3_0_5_aln'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                  sm_rst |                             0000 | 00000000000000000000000000000000
+                 sm_init |                             0001 | 00000000000000000000000000000001
+                   sm_wa |                             0010 | 00000000000000000000000000000010
+              sm_pha_sof |                             0011 | 00000000000000000000000000000011
+              sm_pha_sol |                             0100 | 00000000000000000000000000000100
+              sm_pha_run |                             0101 | 00000000000000000000000000000101
+             sm_lat_init |                             0110 | 00000000000000000000000000000110
+              sm_lat_run |                             0111 | 00000000000000000000000000000111
+              sm_fifo_ld |                             1000 | 00000000000000000000000000001000
+             sm_fifo_run |                             1001 | 00000000000000000000000000001001
+            sm_lock_init |                             1010 | 00000000000000000000000000001010
+                 sm_lock |                             1011 | 00000000000000000000000000001011
+               sm_locked |                             1100 | 00000000000000000000000000001100
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'clk_sm_cur_reg' using encoding 'sequential' in module 'v_hdmi_rx_v3_0_5_aln__parameterized0'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                  sm_rst |                             0000 | 00000000000000000000000000000000
+                 sm_init |                             0001 | 00000000000000000000000000000001
+                   sm_wa |                             0010 | 00000000000000000000000000000010
+              sm_pha_sof |                             0011 | 00000000000000000000000000000011
+              sm_pha_sol |                             0100 | 00000000000000000000000000000100
+              sm_pha_run |                             0101 | 00000000000000000000000000000101
+             sm_lat_init |                             0110 | 00000000000000000000000000000110
+              sm_lat_run |                             0111 | 00000000000000000000000000000111
+              sm_fifo_ld |                             1000 | 00000000000000000000000000001000
+             sm_fifo_run |                             1001 | 00000000000000000000000000001001
+            sm_lock_init |                             1010 | 00000000000000000000000000001010
+                 sm_lock |                             1011 | 00000000000000000000000000001011
+               sm_locked |                             1100 | 00000000000000000000000000001100
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'clk_sm_cur_reg' using encoding 'sequential' in module 'v_hdmi_rx_v3_0_5_aln__parameterized1'
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:38 ; elapsed = 00:00:38 . Memory (MB): peak = 3209.078 ; gain = 474.074 ; free physical = 55204 ; free virtual = 120192
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 1728 (col length:144)
+BRAMs: 624 (col length: RAMB18 144 RAMB36 72)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-7080] Parallel synthesis criteria is not met
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:02:18 ; elapsed = 00:02:20 . Memory (MB): peak = 3463.125 ; gain = 728.121 ; free physical = 56587 ; free virtual = 121608
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:02:29 ; elapsed = 00:02:32 . Memory (MB): peak = 3789.090 ; gain = 1054.086 ; free physical = 55110 ; free virtual = 120134
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:02:31 ; elapsed = 00:02:33 . Memory (MB): peak = 3806.090 ; gain = 1071.086 ; free physical = 55057 ; free virtual = 120081
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+INFO: [Synth 8-7052] The timing for the instance inst/SYS_INST/AUX_INST/PKT_FIFO_INST/aclk_dpram_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:02:37 ; elapsed = 00:02:40 . Memory (MB): peak = 3905.145 ; gain = 1170.141 ; free physical = 54563 ; free virtual = 119589
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:02:41 ; elapsed = 00:02:44 . Memory (MB): peak = 3956.957 ; gain = 1221.953 ; free physical = 54519 ; free virtual = 119544
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:02:41 ; elapsed = 00:02:44 . Memory (MB): peak = 3956.957 ; gain = 1221.953 ; free physical = 54518 ; free virtual = 119543
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:02:42 ; elapsed = 00:02:45 . Memory (MB): peak = 3956.957 ; gain = 1221.953 ; free physical = 54512 ; free virtual = 119537
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:02:42 ; elapsed = 00:02:45 . Memory (MB): peak = 3956.957 ; gain = 1221.953 ; free physical = 54511 ; free virtual = 119537
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:02:43 ; elapsed = 00:02:46 . Memory (MB): peak = 3956.957 ; gain = 1221.953 ; free physical = 54511 ; free virtual = 119537
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:02:43 ; elapsed = 00:02:46 . Memory (MB): peak = 3956.957 ; gain = 1221.953 ; free physical = 54511 ; free virtual = 119537
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+---------+------+
+|      |Cell     |Count |
++------+---------+------+
+|1     |CARRY8   |    61|
+|2     |LUT1     |   198|
+|3     |LUT2     |  1322|
+|4     |LUT3     |   928|
+|5     |LUT4     |  1511|
+|6     |LUT5     |  1724|
+|7     |LUT6     |  3558|
+|8     |MUXF7    |   190|
+|9     |MUXF8    |    16|
+|10    |RAM32M   |     5|
+|11    |RAM32M16 |    23|
+|12    |RAM64M   |     4|
+|13    |RAM64M8  |    64|
+|14    |RAM64X1D |    44|
+|15    |RAM64X1S |     1|
+|16    |RAMB36E2 |     1|
+|17    |SRL16E   |    99|
+|18    |FDCE     |  4732|
+|19    |FDPE     |    84|
+|20    |FDRE     |  3567|
+|21    |FDSE     |    63|
++------+---------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:02:43 ; elapsed = 00:02:46 . Memory (MB): peak = 3956.957 ; gain = 1221.953 ; free physical = 54511 ; free virtual = 119537
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 78 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:02:30 ; elapsed = 00:02:34 . Memory (MB): peak = 3956.957 ; gain = 1087.109 ; free physical = 54512 ; free virtual = 119537
+Synthesis Optimization Complete : Time (s): cpu = 00:02:43 ; elapsed = 00:02:46 . Memory (MB): peak = 3956.957 ; gain = 1221.953 ; free physical = 54512 ; free virtual = 119537
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00.15 ; elapsed = 00:00:00.14 . Memory (MB): peak = 3956.957 ; gain = 0.000 ; free physical = 54677 ; free virtual = 119702
+INFO: [Netlist 29-17] Analyzing 408 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00 . Memory (MB): peak = 3956.957 ; gain = 0.000 ; free physical = 54677 ; free virtual = 119702
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 141 instances were transformed.
+  RAM32M => RAM32M (RAMD32(x6), RAMS32(x2)): 5 instances
+  RAM32M16 => RAM32M16 (RAMD32(x14), RAMS32(x2)): 23 instances
+  RAM64M => RAM64M (RAMD64E(x4)): 4 instances
+  RAM64M8 => RAM64M8 (RAMD64E(x8)): 64 instances
+  RAM64X1D => RAM64X1D (RAMD64E(x2)): 44 instances
+  RAM64X1S => RAM64X1S (RAMS64E): 1 instance 
+
+Synth Design complete | Checksum: 5e8f78f3
+INFO: [Common 17-83] Releasing license: Synthesis
+75 Infos, 108 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:02:59 ; elapsed = 00:02:57 . Memory (MB): peak = 3956.957 ; gain = 2346.789 ; free physical = 54677 ; free virtual = 119703
+INFO: [Common 17-2834] synth_design peak Physical Memory [PSS] (MB): overall = 3138.477; main = 2951.712; forked = 249.502
+INFO: [Common 17-2834] synth_design peak Virtual Memory [VSS] (MB): overall = 4843.668; main = 3939.156; forked = 938.520
+Write ShapeDB Complete: Time (s): cpu = 00:00:00.13 ; elapsed = 00:00:00.05 . Memory (MB): peak = 3963.164 ; gain = 0.000 ; free physical = 54677 ; free virtual = 119703
+INFO: [Common 17-1381] The checkpoint '/scratch/base/base.runs/bd_20f1_v_hdmi_rx_0_synth_1/bd_20f1_v_hdmi_rx_0.dcp' has been generated.
+INFO: [Coretcl 2-1648] Added synthesis output to IP cache for IP bd_20f1_v_hdmi_rx_0, cache-ID = eadf3d5359bfd988
+INFO: [Coretcl 2-1174] Renamed 366 cell refs.
+Write ShapeDB Complete: Time (s): cpu = 00:00:00.13 ; elapsed = 00:00:00.05 . Memory (MB): peak = 3963.164 ; gain = 0.000 ; free physical = 54549 ; free virtual = 119601
+INFO: [Common 17-1381] The checkpoint '/scratch/base/base.runs/bd_20f1_v_hdmi_rx_0_synth_1/bd_20f1_v_hdmi_rx_0.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file bd_20f1_v_hdmi_rx_0_utilization_synth.rpt -pb bd_20f1_v_hdmi_rx_0_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Sun Apr 19 00:00:19 2026...

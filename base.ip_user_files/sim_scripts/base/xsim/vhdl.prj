@@ -1,0 +1,51 @@
+vhdl xil_defaultlib  \
+"../../../../base.gen/sources_1/bd/base/ip/base_axi_intc_0_0/sim/base_axi_intc_0_0.vhd" \
+"../../../../base.gen/sources_1/bd/base/ip/base_fmch_axi_iic_0/sim/base_fmch_axi_iic_0.vhd" \
+"../../../../base.gen/sources_1/bd/base/ip/base_gpio_btns_0/sim/base_gpio_btns_0.vhd" \
+"../../../../base.gen/sources_1/bd/base/ip/base_gpio_leds_0/sim/base_gpio_leds_0.vhd" \
+"../../../../base.gen/sources_1/bd/base/ip/base_gpio_sws_0/sim/base_gpio_sws_0.vhd" \
+"../../../../base.gen/sources_1/bd/base/ip/base_gpio_0/sim/base_gpio_0.vhd" \
+"../../../../base.gen/sources_1/bd/base/ip/base_iic_0/sim/base_iic_0.vhd" \
+"../../../../base.gen/sources_1/bd/base/ip/base_intc_0/sim/base_intc_0.vhd" \
+"../../../../base.gen/sources_1/bd/base/ip/base_intr_0/sim/base_intr_0.vhd" \
+"../../../../base.gen/sources_1/bd/base/ip/base_dlmb_v10_0/sim/base_dlmb_v10_0.vhd" \
+"../../../../base.gen/sources_1/bd/base/ip/base_ilmb_v10_0/sim/base_ilmb_v10_0.vhd" \
+"../../../../base.gen/sources_1/bd/base/ip/base_lmb_bram_if_cntlr_0/sim/base_lmb_bram_if_cntlr_0.vhd" \
+"../../../../base.gen/sources_1/bd/base/ip/base_mb_0/sim/base_mb_0.vhd" \
+"../../../../base.gen/sources_1/bd/base/ip/base_mb_bram_ctrl_0/sim/base_mb_bram_ctrl_0.vhd" \
+"../../../../base.gen/sources_1/bd/base/ip/base_rst_clk_wiz_1_100M_0/sim/base_rst_clk_wiz_1_100M_0.vhd" \
+"../../../../base.gen/sources_1/bd/base/ip/base_spi_0/sim/base_spi_0.vhd" \
+"../../../../base.gen/sources_1/bd/base/ip/base_timer_0/sim/base_timer_0.vhd" \
+"../../../../base.gen/sources_1/bd/base/ip/base_gpio_1/sim/base_gpio_1.vhd" \
+"../../../../base.gen/sources_1/bd/base/ip/base_iic_1/sim/base_iic_1.vhd" \
+"../../../../base.gen/sources_1/bd/base/ip/base_intc_1/sim/base_intc_1.vhd" \
+"../../../../base.gen/sources_1/bd/base/ip/base_intr_1/sim/base_intr_1.vhd" \
+"../../../../base.gen/sources_1/bd/base/ip/base_dlmb_v10_1/sim/base_dlmb_v10_1.vhd" \
+"../../../../base.gen/sources_1/bd/base/ip/base_ilmb_v10_1/sim/base_ilmb_v10_1.vhd" \
+"../../../../base.gen/sources_1/bd/base/ip/base_lmb_bram_if_cntlr_1/sim/base_lmb_bram_if_cntlr_1.vhd" \
+"../../../../base.gen/sources_1/bd/base/ip/base_mb_1/sim/base_mb_1.vhd" \
+"../../../../base.gen/sources_1/bd/base/ip/base_mb_bram_ctrl_1/sim/base_mb_bram_ctrl_1.vhd" \
+"../../../../base.gen/sources_1/bd/base/ip/base_rst_clk_wiz_1_100M_1/sim/base_rst_clk_wiz_1_100M_1.vhd" \
+"../../../../base.gen/sources_1/bd/base/ip/base_spi_1/sim/base_spi_1.vhd" \
+"../../../../base.gen/sources_1/bd/base/ip/base_timer_1/sim/base_timer_1.vhd" \
+"../../../../base.gen/sources_1/bd/base/ip/base_mdm_0/sim/base_mdm_0.vhd" \
+"../../../../base.gen/sources_1/bd/base/ip/base_pmod0_buf_0/util_ds_buf.vhd" \
+"../../../../base.gen/sources_1/bd/base/ip/base_pmod0_buf_0/sim/base_pmod0_buf_0.vhd" \
+"../../../../base.gen/sources_1/bd/base/ip/base_pmod1_buf_0/sim/base_pmod1_buf_0.vhd" \
+"../../../../base.gen/sources_1/bd/base/ip/base_proc_sys_reset_0_0/sim/base_proc_sys_reset_0_0.vhd" \
+"../../../../base.gen/sources_1/bd/base/ip/base_proc_sys_reset_1_0/sim/base_proc_sys_reset_1_0.vhd" \
+"../../../../base.gen/sources_1/bd/base/ip/base_proc_sys_reset_2_0/sim/base_proc_sys_reset_2_0.vhd" \
+"../../../../base.gen/sources_1/bd/base/ip/base_proc_sys_reset_3_0/sim/base_proc_sys_reset_3_0.vhd" \
+"../../../../base.gen/sources_1/bd/base/ip/base_reset_control_0/sim/base_reset_control_0.vhd" \
+"../../../../base.gen/sources_1/bd/base/ip/base_shutdown_HP0_FPD_0/sim/base_shutdown_HP0_FPD_0.vhd" \
+"../../../../base.gen/sources_1/bd/base/ip/base_shutdown_HP2_FPD_0/sim/base_shutdown_HP2_FPD_0.vhd" \
+"../../../../base.gen/sources_1/bd/base/ip/base_shutdown_LPD_0/sim/base_shutdown_LPD_0.vhd" \
+"../../../../base.gen/sources_1/bd/base/ip/base_axi_vdma_0/sim/base_axi_vdma_0.vhd" \
+"../../../../base.gen/sources_1/bd/base/ip/base_frontend_1/bd_0/ip/ip_1/sim/bd_e030_v_tc_0.vhd" \
+"../../../../base.gen/sources_1/bd/base/ip/base_dru_ibufds_gt_odiv2_0/sim/base_dru_ibufds_gt_odiv2_0.vhd" \
+"../../../../base.gen/sources_1/bd/base/ip/base_gt_refclk_buf_0/sim/base_gt_refclk_buf_0.vhd" \
+"../../../../base.gen/sources_1/bd/base/ip/base_axi_bram_ctrl_0_0/sim/base_axi_bram_ctrl_0_0.vhd" \
+"../../../../base.gen/sources_1/bd/base/ip/base_axi_dma_0_0/sim/base_axi_dma_0_0.vhd" \
+
+# Do not sort compile order
+nosort
